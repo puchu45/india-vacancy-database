@@ -2,6 +2,7 @@
 """Public government recruitment notice discovery; unverified leads are never called open vacancies."""
 import hashlib,json,re,ssl,sys
 from io import BytesIO
+from concurrent.futures import ThreadPoolExecutor,as_completed
 from datetime import datetime
 from pathlib import Path
 from html.parser import HTMLParser
@@ -155,12 +156,21 @@ def main():
     sources=read("config/sources.json",[])
     new={"iti":[],"nursing":[]};results=[]
     history=read("data/discovery-history.json",{})
-    for source in sources:
-        try:
-            found=discover(source,history)
-            for j in found:new[j.get("target") or ("nursing" if NURSING.search(j.get("post","")) else "iti")].append(j)
-            results.append({"source":source["name"],"ok":True,"candidates":len(found)})
-        except Exception as e:results.append({"source":source["name"],"ok":False,"error":str(e)[:140]})
+    # Most official recruitment portals have slow responses. Concurrent bounded scans
+    # allow all configured sources to be attempted within the hosted-run limit.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures={pool.submit(discover,source,history):source for source in sources}
+        for future in as_completed(futures):
+            source=futures[future]
+            try:
+                found=future.result()
+                for j in found:
+                    target=j.get("target") or ("nursing" if NURSING.search(j.get("post","")) else "iti")
+                    if target in new:new[target].append(j)
+                results.append({"source":source["name"],"ok":True,"candidates":len(found)})
+            except Exception as e:
+                results.append({"source":source["name"],"ok":False,"error":str(e)[:140]})
+    results.sort(key=lambda r:r["source"])
     counts={}
     for target in ("iti","nursing"):
         previous=read("data/"+target+".json",{"vacancies":[]}).get("vacancies",[])
@@ -176,7 +186,7 @@ def main():
         write("data/"+target+".json",{"schema_version":1,"target":target,"updated_at":NOW.isoformat(),"disclaimer":"These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.", "vacancies":records})
     successes=sum(r["ok"] for r in results)
     write("data/discovery-history.json",history)
-    write("data/status.json",{"schema_version":1,"last_attempt_at":NOW.isoformat(),"last_success_at":NOW.isoformat() if successes else None,"source_count":len(sources),"source_success_count":successes,"record_counts":counts,"source_results":results,"coverage_notice":"Selected official pages, not exhaustive. Linked PDF inspection only classifies leads; open registration and eligibility still require review.","automation":"GitHub Actions scheduled for 08:00 IST; execution can be delayed."})
+    write("data/status.json",{"schema_version":1,"last_attempt_at":NOW.isoformat(),"last_success_at":NOW.isoformat() if successes else None,"source_count":len(sources),"source_success_count":successes,"source_failed_count":len(sources)-successes,"coverage_complete":False,"record_counts":counts,"source_results":results,"coverage_notice":"Not exhaustive: a successful fetch does not guarantee notices are parsed. Some portals require JavaScript, captcha, login or manual PDF review. No claim of every vacancy.","automation":"GitHub Actions scheduled for 08:00 IST; execution can be delayed."})
     print(json.dumps({"sources_ok":successes,"sources_total":len(sources),"count":counts}))
     if not successes:sys.exit("No official pages successfully fetched")
 if __name__=="__main__":main()
