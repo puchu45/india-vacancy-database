@@ -141,7 +141,7 @@ def discover(source,history):
         try:
             if (NOW.date()-__import__("datetime").date.fromisoformat(first)).days>14:continue
         except ValueError:continue
-        leads.append({"id":ident,"name":title,"post":description,"org":source["name"],"state":source["state"],"category":"State" if source["state"]!="India" else "Central","tag":"NOTICE FOUND — VERIFY OPENING","verification":"needs_review","is_open_confirmed":False,"seats":None,"ur":None,"fee":None,"pay":None,"age":None,"eligibility":"Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.","medical":"Not verified","apply_url":None,"notice_url":full,"deadline":None,"registration_deadline":None,"first_seen":first,"last_seen":TODAY,"source_url":source["url"]})
+        leads.append({"id":ident,"target":target,"name":title,"post":description,"org":source["name"],"state":source["state"],"category":"State" if source["state"]!="India" else "Central","tag":"NOTICE FOUND — VERIFY OPENING","verification":"needs_review","is_open_confirmed":False,"seats":None,"ur":None,"fee":None,"pay":None,"age":None,"eligibility":"Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.","medical":"Not verified","apply_url":None,"notice_url":full,"deadline":None,"registration_deadline":None,"first_seen":first,"last_seen":TODAY,"source_url":source["url"]})
     return leads[:40]
 
 def keep(job):
@@ -158,7 +158,7 @@ def main():
     for source in sources:
         try:
             found=discover(source,history)
-            for j in found:new["nursing" if NURSING.search(j["name"]) else "iti"].append(j)
+            for j in found:new[j.get("target") or ("nursing" if NURSING.search(j.get("post","")) else "iti")].append(j)
             results.append({"source":source["name"],"ok":True,"candidates":len(found)})
         except Exception as e:results.append({"source":source["name"],"ok":False,"error":str(e)[:140]})
     counts={}
