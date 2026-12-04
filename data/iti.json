@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-04T07:59:13.379560+05:30",
+  "updated_at": "2026-12-04T08:00:19.632285+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -134,7 +134,8 @@
       "registration_deadline": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://cdac.in/index.aspx?PC=esb004&id=current_jobs"
+      "source_url": "https://cdac.in/index.aspx?PC=esb004&id=current_jobs",
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-da36f6f0af5e79c783",
@@ -160,7 +161,8 @@
       "registration_deadline": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://cdac.in/index.aspx?PC=esb004&id=current_jobs"
+      "source_url": "https://cdac.in/index.aspx?PC=esb004&id=current_jobs",
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-f9defd4c10747e5420",
@@ -186,7 +188,8 @@
       "registration_deadline": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://www.tnpsc.gov.in/"
+      "source_url": "https://www.tnpsc.gov.in/",
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-50340a250551866cfe",
@@ -212,7 +215,8 @@
       "registration_deadline": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://mpsc.meghalaya.gov.in/"
+      "source_url": "https://mpsc.meghalaya.gov.in/",
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-a8f7786812f2e37af4",
@@ -265,7 +269,8 @@
       "registration_deadline": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://mpsc.meghalaya.gov.in/"
+      "source_url": "https://mpsc.meghalaya.gov.in/",
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-574d5a81886ef8f1fe",
@@ -291,7 +296,8 @@
       "registration_deadline": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://mpsc.meghalaya.gov.in/"
+      "source_url": "https://mpsc.meghalaya.gov.in/",
+      "registration_open_confirmed": false
     }
   ]
 }

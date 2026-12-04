@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T07:59:13.379560+05:30",
-  "last_success_at": "2026-12-04T07:59:13.379560+05:30",
+  "last_attempt_at": "2026-12-04T08:00:19.632285+05:30",
+  "last_success_at": "2026-12-04T08:00:19.632285+05:30",
   "source_count": 57,
-  "source_success_count": 25,
-  "source_failed_count": 32,
+  "source_success_count": 26,
+  "source_failed_count": 31,
   "coverage_complete": false,
   "record_counts": {
     "iti": 11,
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -99,7 +99,7 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)>"
     },
     {
       "source": "IBPS",
@@ -138,8 +138,8 @@
     },
     {
       "source": "Jharkhand Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Karnataka Public Service Commission",
