@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-04T08:00:19.632285+05:30",
-  "disclaimer": "Verified openings are distinguished from unreviewed discovery leads. The live scanner does not establish eligibility by keywords alone.",
+  "updated_at": "2026-12-04T08:03:11.223708+05:30",
+  "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
       "id": "dsssb-06-2026-mts-higher-edu",
@@ -111,33 +111,6 @@
       "ur": 24
     },
     {
-      "id": "notice-4a11c88285cc207215",
-      "target": "iti",
-      "name": "Advertisement for Consultant (IT & Network Engineer)",
-      "post": "● M.E/M.Tech/Post Graduate degree in CSE/EEE/ECE/IT or in relevant domain(s) with 60%",
-      "org": "C-DAC Current Openings",
-      "state": "India",
-      "category": "Central",
-      "tag": "NOTICE FOUND — VERIFY OPENING",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "seats": null,
-      "ur": null,
-      "fee": null,
-      "pay": null,
-      "age": null,
-      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
-      "medical": "Not verified",
-      "apply_url": null,
-      "notice_url": "https://cdac.in/index.aspx?id=pdf_hrd_sil&dynamicId=Advertisement-Consultant.pdf",
-      "deadline": null,
-      "registration_deadline": null,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "source_url": "https://cdac.in/index.aspx?PC=esb004&id=current_jobs",
-      "registration_open_confirmed": false
-    },
-    {
       "id": "notice-f9defd4c10747e5420",
       "target": "iti",
       "name": "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
@@ -163,6 +136,32 @@
       "last_seen": "2026-12-04",
       "source_url": "https://www.tnpsc.gov.in/",
       "registration_open_confirmed": false
+    },
+    {
+      "id": "notice-a8f7786812f2e37af4",
+      "target": "iti",
+      "name": "Notification for Centralized combined examination-2026 for direct recruitment to the post of Technical Assistant (T-3) in respect of ICAR Institute and Senior Technical Assistant (T-4) in respect of KVKs of ICAR",
+      "post": "Notification for Centralized combined examination-2026 for direct recruitment to the post of Technical Assistant (T-3) in respect of ICAR Institute and Senior Technical Assistant (T-4) in respect of KVKs of ICAR",
+      "org": "ICAR CIRCOT Official Notifications",
+      "state": "India",
+      "category": "Central",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://circot.icar.gov.in/notification-centralized-combined-examination-2026-direct-recruitment-post-technical-assistant-t-3",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "source_url": "https://circot.icar.gov.in/"
     }
   ]
 }

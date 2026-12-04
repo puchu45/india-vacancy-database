@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T08:00:19.632285+05:30",
-  "last_success_at": "2026-12-04T08:00:19.632285+05:30",
+  "last_attempt_at": "2026-12-04T08:03:11.223708+05:30",
+  "last_success_at": "2026-12-04T08:03:11.223708+05:30",
   "source_count": 57,
-  "source_success_count": 26,
-  "source_failed_count": 31,
+  "source_success_count": 25,
+  "source_failed_count": 32,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 11,
+    "iti": 6,
     "nursing": 5
   },
   "source_results": [
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -54,7 +54,7 @@
     {
       "source": "C-DAC Current Openings",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "Chhattisgarh Public Service Commission",
@@ -138,8 +138,8 @@
     },
     {
       "source": "Jharkhand Public Service Commission",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Karnataka Public Service Commission",
@@ -169,7 +169,7 @@
     {
       "source": "Meghalaya Public Service Commission",
       "ok": true,
-      "candidates": 3
+      "candidates": 0
     },
     {
       "source": "Mizoram Public Service Commission",
