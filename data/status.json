@@ -1,12 +1,75 @@
 {
   "schema_version": 1,
-  "last_attempt_at": null,
-  "last_success_at": null,
+  "last_attempt_at": "2026-12-04T07:30:05.528419+05:30",
+  "last_success_at": "2026-12-04T07:30:05.528419+05:30",
   "source_count": 12,
-  "source_success_count": 0,
+  "source_success_count": 7,
   "record_counts": {
     "iti": 0,
     "nursing": 0
   },
-  "coverage_notice": "Awaiting first official-source scanning run. Sources are a limited selection, not all Indian vacancies."
+  "source_results": [
+    {
+      "source": "Cooch Behar",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Purulia",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Paschim Medinipur",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Jalpaiguri",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Bankura",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "DSSSB",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "UPSC",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "BPSC",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "WBHRB",
+      "ok": false,
+      "error": "HTTP Error 526: <none>"
+    },
+    {
+      "source": "ESIC",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "JIPMER",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "source": "PGIMER",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    }
+  ],
+  "coverage_notice": "12 selected official pages; not exhaustive across India. Sources may be inaccessible or require manual PDF inspection.",
+  "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed."
 }
