@@ -42,6 +42,9 @@ def trusted_url(url):
     h=(u.hostname or "").lower()
     return bool(h) and not h in ("localhost","127.0.0.1") and not h.endswith(".local") and not u.username and not u.password
 def normalize(s):return " ".join(s.split())[:350]
+def is_listing_page(url):
+    path=urlparse(url).path.lower().rstrip("/")
+    return path.endswith(("/index.aspx","/notification.aspx","/notifications","/recruitment","/vacancies","/career","/careers")) or path in ("","/")
 def fetch_document(url):
     if not trusted_url(url):raise ValueError("unsafe or missing notice URL")
     req=Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; IndiaVacancyNoticeVerifier/1.0)","Accept":"application/pdf,text/html"})
@@ -109,6 +112,9 @@ def inspect(job):
     if job.get("verification")=="verified":return job,{"id":job.get("id"),"outcome":"already_reviewed"}
     url=job.get("notice_url")
     if not url or not trusted_url(url):return job,{"id":job.get("id"),"outcome":"no_official_notice_url"}
+    if is_listing_page(url):
+        job["extraction_status"]="needs_post_specific_notice_url"
+        return job,{"id":job.get("id"),"outcome":"needs_post_specific_notice_url"}
     try:
         text,doc_type,pages=fetch_document(url)
         extracted=extract(text)
