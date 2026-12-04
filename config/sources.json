@@ -1,0 +1,109 @@
+[
+  {
+    "name": "Cooch Behar",
+    "url": "https://coochbehar.gov.in/notice_category/recruitment/",
+    "state": "West Bengal",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "Purulia",
+    "url": "https://purulia.gov.in/notice_category/recruitment/",
+    "state": "West Bengal",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "Paschim Medinipur",
+    "url": "https://paschimmedinipur.gov.in/notice_category/recruitment/",
+    "state": "West Bengal",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "Jalpaiguri",
+    "url": "https://jalpaiguri.gov.in/notice_category/recruitment/",
+    "state": "West Bengal",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "Bankura",
+    "url": "https://bankura.gov.in/notice_category/recruitment/",
+    "state": "West Bengal",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "DSSSB",
+    "url": "https://dsssb.delhi.gov.in/",
+    "state": "Delhi",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "UPSC",
+    "url": "https://upsc.gov.in/recruitment/recruitment-advertisements",
+    "state": "India",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "BPSC",
+    "url": "https://bpsc.bihar.gov.in/",
+    "state": "Bihar",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "WBHRB",
+    "url": "https://www.wbhrb.in/",
+    "state": "West Bengal",
+    "targets": [
+      "nursing"
+    ]
+  },
+  {
+    "name": "ESIC",
+    "url": "https://www.esic.gov.in/recruitments",
+    "state": "India",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "JIPMER",
+    "url": "https://jipmer.edu.in/",
+    "state": "Puducherry",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "PGIMER",
+    "url": "https://pgimer.edu.in/",
+    "state": "Chandigarh",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  }
+]
