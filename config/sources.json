@@ -201,5 +201,29 @@
       "iti",
       "nursing"
     ]
+  },
+  {
+    "name": "ASRB ICAR Recruitment",
+    "url": "https://asrb.gov.in/",
+    "state": "India",
+    "targets": [
+      "iti"
+    ]
+  },
+  {
+    "name": "ICAR CIRCOT Official Notifications",
+    "url": "https://circot.icar.gov.in/",
+    "state": "India",
+    "targets": [
+      "iti"
+    ]
+  },
+  {
+    "name": "ICAR Recruitment",
+    "url": "https://icar.gov.in/",
+    "state": "India",
+    "targets": [
+      "iti"
+    ]
   }
 ]
