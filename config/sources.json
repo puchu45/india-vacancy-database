@@ -560,5 +560,23 @@
       "iti"
     ],
     "source_type": "central_recruitment"
+  },
+  {
+    "name": "CSIR Recruitment Opportunities",
+    "url": "https://www.csir.res.in/career-opportunities/recruitment",
+    "state": "India",
+    "targets": [
+      "iti"
+    ],
+    "source_type": "central_recruitment"
+  },
+  {
+    "name": "Bihar Public Service Commission Advertisements",
+    "url": "https://bpsc.bihar.gov.in/advertisement/",
+    "state": "Bihar",
+    "targets": [
+      "iti"
+    ],
+    "source_type": "state_psc"
   }
 ]
