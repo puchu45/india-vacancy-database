@@ -46,7 +46,7 @@
   },
   {
     "name": "DSSSB",
-    "url": "https://dsssb.delhi.gov.in/",
+    "url": "https://dsssb.delhi.gov.in/dsssb-vacancies?page=0",
     "state": "Delhi",
     "targets": [
       "iti",
@@ -55,7 +55,7 @@
   },
   {
     "name": "UPSC",
-    "url": "https://upsc.gov.in/recruitment/recruitment-advertisements",
+    "url": "https://www.upsc.gov.in/advertisements/",
     "state": "India",
     "targets": [
       "iti",
@@ -101,6 +101,92 @@
     "name": "PGIMER",
     "url": "https://pgimer.edu.in/",
     "state": "Chandigarh",
+    "targets": [
+      "iti",
+      "nursing"
+    ]
+  },
+  {
+    "name": "WB Health",
+    "url": "https://www.wbhealth.gov.in/",
+    "state": "West Bengal",
+    "targets": [
+      "nursing"
+    ]
+  },
+  {
+    "name": "AIIMS Exams",
+    "url": "https://www.aiimsexams.ac.in/",
+    "state": "India",
+    "targets": [
+      "nursing",
+      "iti"
+    ]
+  },
+  {
+    "name": "Odisha OSSSC",
+    "url": "https://www.osssc.gov.in/",
+    "state": "Odisha",
+    "targets": [
+      "nursing",
+      "iti"
+    ]
+  },
+  {
+    "name": "Tamil Nadu MRB",
+    "url": "https://www.mrb.tn.gov.in/",
+    "state": "Tamil Nadu",
+    "targets": [
+      "nursing"
+    ]
+  },
+  {
+    "name": "Kerala PSC",
+    "url": "https://www.keralapsc.gov.in/notifications",
+    "state": "Kerala",
+    "targets": [
+      "nursing",
+      "iti"
+    ]
+  },
+  {
+    "name": "Bihar BTSC",
+    "url": "https://btsc.bihar.gov.in/",
+    "state": "Bihar",
+    "targets": [
+      "nursing",
+      "iti"
+    ]
+  },
+  {
+    "name": "Rajasthan RSSB",
+    "url": "https://rssb.rajasthan.gov.in/",
+    "state": "Rajasthan",
+    "targets": [
+      "nursing",
+      "iti"
+    ]
+  },
+  {
+    "name": "SSC",
+    "url": "https://ssc.gov.in/",
+    "state": "India",
+    "targets": [
+      "iti"
+    ]
+  },
+  {
+    "name": "IBPS",
+    "url": "https://www.ibps.in/",
+    "state": "India",
+    "targets": [
+      "iti"
+    ]
+  },
+  {
+    "name": "Railway RRB",
+    "url": "https://www.rrbapply.gov.in/",
+    "state": "India",
     "targets": [
       "iti",
       "nursing"
