@@ -32,12 +32,14 @@ jobs:
           git reset --hard origin/main
       - name: Scan official recruitment pages
         run: python scripts/update_vacancies.py
+      - name: Extract post-specific notice details from linked HTML and PDFs
+        run: python scripts/verify_notices.py
       - name: Commit latest records and status
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/iti.json data/nursing.json data/status.json data/discovery-history.json
+          git add data/iti.json data/nursing.json data/status.json data/discovery-history.json data/verification-report.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh recruitment notice feed"
             if ! git push; then
