@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "last_attempt_at": null,
+  "last_success_at": null,
+  "source_count": 12,
+  "source_success_count": 0,
+  "record_counts": {
+    "iti": 0,
+    "nursing": 0
+  },
+  "coverage_notice": "Awaiting first official-source scanning run. Sources are a limited selection, not all Indian vacancies."
+}
