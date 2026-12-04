@@ -16,6 +16,14 @@ TODAY=NOW.date().isoformat()
 NURSING=re.compile(r"\b(nurs(?:e|es|ing)|gnm|staff\s*nurse|nursing\s*officer|community\s*health\s*officer)\b",re.I)
 ITI=re.compile(r"\b(technical\s*assistant|data\s*entry|clerk|programmer|information\s*technology|computer\s*operator|graduate|combined\s*examination|software\s*engineer|system\s*administrator|ssc\s*cgl|multi[- ]tasking)\b",re.I)
 RECRUIT=re.compile(r"recruitment|vacanc(?:y|ies)|employment|appointment|advertisement|notification|apply\s*online|staff\s*nurse|nursing\s*officer|gnm|technical\s*assistant",re.I)
+# Result-stage announcements are not new vacancies.
+NON_VACANCY=re.compile(r"answer keys?|interview|screening test|written examination|select(?:ion)? list|admit card|hall ticket|results? declared|syllabus",re.I)
+def is_valid_lead(job):
+    if job.get("verification")=="verified":return True
+    title=job.get("name","")
+    if NON_VACANCY.search(title):return False
+    if job.get("id","").startswith("notice-") and any(x in (job.get("post","").lower()) for x in ["post graduate degree", "m.e/m.tech"]):return False
+    return True
 def read(path,default):
     try: return json.loads((ROOT/path).read_text(encoding="utf8"))
     except (OSError,ValueError): return default
@@ -119,7 +127,7 @@ def discover(source,history):
     leads=[];followed=0;seen=set()
     for href,title in parser.links:
         title=" ".join(title.split())[:220]
-        if len(title)<12 or not RECRUIT.search(title):continue
+        if len(title)<12 or not RECRUIT.search(title) or NON_VACANCY.search(title):continue
         if re.search(r"\b(?:201\d|202[0-5])\b",title):continue
         full=urldefrag(urljoin(source["url"],href))[0]
         h=urlparse(full).hostname
@@ -181,7 +189,7 @@ def main():
                 records[j["id"]]["registration_deadline"]=j.get("registration_deadline") or records[j["id"]].get("registration_deadline")
                 records[j["id"]]["registration_open_confirmed"]=j.get("registration_open_confirmed",records[j["id"]].get("registration_open_confirmed",False))
             else:records[j["id"]]=j
-        records=sorted([j for j in records.values() if keep(j)],key=lambda j:(j.get("deadline") or "9999",j.get("name","")))
+        records=sorted([j for j in records.values() if keep(j) and is_valid_lead(j)],key=lambda j:(j.get("deadline") or "9999",j.get("name","")))
         counts[target]=len(records)
         write("data/"+target+".json",{"schema_version":1,"target":target,"updated_at":NOW.isoformat(),"disclaimer":"These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.", "vacancies":records})
     successes=sum(r["ok"] for r in results)
