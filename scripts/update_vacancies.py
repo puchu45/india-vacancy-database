@@ -18,6 +18,16 @@ ITI=re.compile(r"\b(technical\s*assistant|data\s*entry|clerk|programmer|informat
 RECRUIT=re.compile(r"recruitment|vacanc(?:y|ies)|employment|appointment|advertisement|notification|apply\s*online|staff\s*nurse|nursing\s*officer|gnm|technical\s*assistant",re.I)
 # Result-stage announcements are not new vacancies.
 NON_VACANCY=re.compile(r"answer keys?|interview|screening test|written examination|select(?:ion)? list|admit card|hall ticket|results? declared|syllabus",re.I)
+# Prevent a general ICAR notice from appearing alongside the separately verified
+# T-3 IT and T-4 IT post entries. Do not suppress unrelated ICAR examinations.
+ICAR_T3_T4=re.compile(r"(?:centralized combined examination|centralized combined recruitment|technical assistant\\s*\\(t-?3\\))",re.I)
+def recruitment_duplicate(job,records):
+    if job.get("verification")=="verified":return False
+    blob=" ".join(str(job.get(k) or "") for k in ("name","post","org","notice_url","source_url"))
+    if ("icar" in blob.lower() or "asrb" in blob.lower()) and ICAR_T3_T4.search(blob):
+        return any(r.get("id") in ("asrb-icar-2026-t3-it","asrb-icar-2026-t4-it") and r.get("verification")=="verified" for r in records)
+    return False
+
 def is_valid_lead(job):
     if job.get("verification")=="verified":return True
     title=job.get("name","")
@@ -189,7 +199,8 @@ def main():
                 records[j["id"]]["registration_deadline"]=j.get("registration_deadline") or records[j["id"]].get("registration_deadline")
                 records[j["id"]]["registration_open_confirmed"]=j.get("registration_open_confirmed",records[j["id"]].get("registration_open_confirmed",False))
             else:records[j["id"]]=j
-        records=sorted([j for j in records.values() if keep(j) and is_valid_lead(j)],key=lambda j:(j.get("deadline") or "9999",j.get("name","")))
+        records=[j for j in records.values() if keep(j) and is_valid_lead(j)]
+        records=sorted([j for j in records if not recruitment_duplicate(j,records)],key=lambda j:(j.get("deadline") or "9999",j.get("name","")))
         counts[target]=len(records)
         write("data/"+target+".json",{"schema_version":1,"target":target,"updated_at":NOW.isoformat(),"disclaimer":"These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.", "vacancies":records})
     successes=sum(r["ok"] for r in results)
