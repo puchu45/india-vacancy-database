@@ -1,36 +1,43 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T07:56:19.285999+05:30",
-  "last_success_at": "2026-12-04T07:56:19.285999+05:30",
-  "source_count": 26,
-  "source_success_count": 14,
+  "last_attempt_at": "2026-12-04T07:59:13.379560+05:30",
+  "last_success_at": "2026-12-04T07:59:13.379560+05:30",
+  "source_count": 57,
+  "source_success_count": 25,
+  "source_failed_count": 32,
+  "coverage_complete": false,
   "record_counts": {
-    "iti": 5,
+    "iti": 11,
     "nursing": 5
   },
   "source_results": [
     {
-      "source": "West Bengal Health live application portal",
-      "ok": true,
-      "candidates": 6
-    },
-    {
-      "source": "Cooch Behar",
+      "source": "AIIMS Exams",
       "ok": true,
       "candidates": 0
     },
     {
-      "source": "Purulia",
-      "ok": true,
-      "candidates": 0
+      "source": "ASRB ICAR Recruitment",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
-      "source": "Paschim Medinipur",
-      "ok": true,
-      "candidates": 0
+      "source": "Andhra Pradesh Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     {
-      "source": "Jalpaiguri",
+      "source": "Arunachal Pradesh Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Assam Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "BPSC",
       "ok": true,
       "candidates": 0
     },
@@ -40,24 +47,34 @@
       "candidates": 0
     },
     {
+      "source": "Bihar BTSC",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "C-DAC Current Openings",
+      "ok": true,
+      "candidates": 2
+    },
+    {
+      "source": "Chhattisgarh Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Cooch Behar",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "DRDO Vacancies",
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
       "source": "DSSSB",
       "ok": true,
       "candidates": 0
-    },
-    {
-      "source": "UPSC",
-      "ok": true,
-      "candidates": 0
-    },
-    {
-      "source": "BPSC",
-      "ok": true,
-      "candidates": 0
-    },
-    {
-      "source": "WBHRB",
-      "ok": false,
-      "error": "HTTP Error 526: <none>"
     },
     {
       "source": "ESIC",
@@ -65,32 +82,67 @@
       "error": "<urlopen error timed out>"
     },
     {
+      "source": "Goa Public Service Commission",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Gujarat Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "Haryana Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Himachal Pradesh Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "IBPS",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "ICAR CIRCOT Official Notifications",
+      "ok": true,
+      "candidates": 1
+    },
+    {
+      "source": "ICAR Recruitment",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'icar.gov.in'. (_"
+    },
+    {
+      "source": "ISRO Current Opportunities",
+      "ok": true,
+      "candidates": 0
+    },
+    {
       "source": "JIPMER",
       "ok": false,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
-      "source": "PGIMER",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "source": "WB Health",
-      "ok": false,
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "source": "AIIMS Exams",
+      "source": "Jalpaiguri",
       "ok": true,
       "candidates": 0
     },
     {
-      "source": "Odisha OSSSC",
+      "source": "Jammu and Kashmir Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "error": "<urlopen error timed out>"
     },
     {
-      "source": "Tamil Nadu MRB",
+      "source": "Jharkhand Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Karnataka Public Service Commission",
       "ok": false,
       "error": "<urlopen error timed out>"
     },
@@ -100,9 +152,79 @@
       "candidates": 0
     },
     {
-      "source": "Bihar BTSC",
+      "source": "Madhya Pradesh Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Maharashtra Public Service Commission",
       "ok": true,
       "candidates": 0
+    },
+    {
+      "source": "Manipur Public Service Commission",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Meghalaya Public Service Commission",
+      "ok": true,
+      "candidates": 3
+    },
+    {
+      "source": "Mizoram Public Service Commission",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NIELIT Government Recruitment",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Nagaland Public Service Commission",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Odisha OSSSC",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "source": "Odisha Public Service Commission",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "PGIMER",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "source": "Paschim Medinipur",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Punjab Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Purulia",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Railway RRB",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Rajasthan Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Rajasthan RSSB",
@@ -115,31 +237,66 @@
       "candidates": 0
     },
     {
-      "source": "IBPS",
+      "source": "Sikkim Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      "error": "<urlopen error timed out>"
     },
     {
-      "source": "Railway RRB",
+      "source": "Tamil Nadu MRB",
       "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
-      "source": "ASRB ICAR Recruitment",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "source": "ICAR CIRCOT Official Notifications",
+      "source": "Tamil Nadu Public Service Commission",
       "ok": true,
       "candidates": 1
     },
     {
-      "source": "ICAR Recruitment",
+      "source": "Telangana Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'icar.gov.in'. (_"
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "source": "Tripura Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "UPSC",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Uttar Pradesh Public Service Commission",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Uttarakhand Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "WB Health",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "WBHRB",
+      "ok": false,
+      "error": "HTTP Error 526: <none>"
+    },
+    {
+      "source": "West Bengal Health live application portal",
+      "ok": true,
+      "candidates": 6
+    },
+    {
+      "source": "West Bengal Public Service Commission",
+      "ok": false,
+      "error": "<urlopen error timed out>"
     }
   ],
-  "coverage_notice": "Selected official pages, not exhaustive. Linked PDF inspection only classifies leads; open registration and eligibility still require review.",
+  "coverage_notice": "Not exhaustive: a successful fetch does not guarantee notices are parsed. Some portals require JavaScript, captcha, login or manual PDF review. No claim of every vacancy.",
   "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed."
 }
