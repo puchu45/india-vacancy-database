@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T07:48:44.684351+05:30",
-  "last_success_at": "2026-12-04T07:48:44.684351+05:30",
-  "source_count": 23,
+  "last_attempt_at": "2026-12-04T07:56:19.285999+05:30",
+  "last_success_at": "2026-12-04T07:56:19.285999+05:30",
+  "source_count": 26,
   "source_success_count": 14,
   "record_counts": {
-    "iti": 2,
+    "iti": 5,
     "nursing": 5
   },
   "source_results": [
@@ -116,13 +116,28 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "Railway RRB",
       "ok": false,
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "ASRB ICAR Recruitment",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "source": "ICAR CIRCOT Official Notifications",
+      "ok": true,
+      "candidates": 1
+    },
+    {
+      "source": "ICAR Recruitment",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'icar.gov.in'. (_"
     }
   ],
   "coverage_notice": "Selected official pages, not exhaustive. Linked PDF inspection only classifies leads; open registration and eligibility still require review.",

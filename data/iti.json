@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-04T08:00:00+05:30",
-  "disclaimer": "ASRB ICAR vacancy opening and IT discipline verified using 11 Nov 2026 official notice. Medical suitability not confirmed.",
+  "updated_at": "2026-12-04T07:56:19.285999+05:30",
+  "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
       "id": "dsssb-06-2026-mts-higher-edu",
@@ -109,6 +109,32 @@
       "post": "Senior Technical Assistant (T-4) — Information Technology",
       "seats": 48,
       "ur": 24
+    },
+    {
+      "id": "notice-a8f7786812f2e37af4",
+      "target": "iti",
+      "name": "Notification for Centralized combined examination-2026 for direct recruitment to the post of Technical Assistant (T-3) in respect of ICAR Institute and Senior Technical Assistant (T-4) in respect of KVKs of ICAR",
+      "post": "Notification for Centralized combined examination-2026 for direct recruitment to the post of Technical Assistant (T-3) in respect of ICAR Institute and Senior Technical Assistant (T-4) in respect of KVKs of ICAR",
+      "org": "ICAR CIRCOT Official Notifications",
+      "state": "India",
+      "category": "Central",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://circot.icar.gov.in/notification-centralized-combined-examination-2026-direct-recruitment-post-technical-assistant-t-3",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "source_url": "https://circot.icar.gov.in/"
     }
   ]
 }
