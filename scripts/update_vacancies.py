@@ -58,7 +58,57 @@ def inspect_notice(url):
         p=Plain();p.feed(raw.decode("utf-8","replace"))
         return "".join(p.parts)[:45000]
 
+def discover_wbhealth(source,history):
+    """Official live-registration list. A listed open window is not a full eligibility check."""
+    from bs4 import BeautifulSoup
+    req=Request(source["url"],headers={"User-Agent":"Mozilla/5.0","Accept":"text/html"})
+    with urlopen(req,timeout=12,context=ssl.create_default_context()) as res:
+        html=res.read(900000).decode(res.headers.get_content_charset() or "utf-8","replace")
+    soup=BeautifulSoup(html,"html.parser")
+    found=[];seen=set()
+    for row in soup.select("tr"):
+        cells=[" ".join(t.stripped_strings) for t in row.find_all(["th","td"],recursive=False)]
+        whole=" ".join(cells)
+        if not whole or "Last Date for Registration" not in whole:continue
+        if not re.search(r"Online Application is Open",whole,re.I):continue
+        match=re.search(r"Last Date for Registration is\s*(\d{1,2}\s+[A-Za-z]+\s+20\d{2})",whole,re.I)
+        if not match:continue
+        try:registration=datetime.strptime(match.group(1),"%d %b %Y").date().isoformat()
+        except ValueError:
+            try:registration=datetime.strptime(match.group(1),"%d %B %Y").date().isoformat()
+            except ValueError:continue
+        if registration<TODAY:continue
+        post=cells[1] if len(cells)>1 else cells[0]
+        programme=cells[2] if len(cells)>2 else ""
+        if len(post)>150 or len(post)<5 or len(programme)>140:continue
+        target="nursing" if NURSING.search(post) else ("iti" if ITI.search(post) else None)
+        if target not in source["targets"]:continue
+        key=(target,post.lower(),programme.lower())
+        if key in seen:continue
+        seen.add(key)
+        # Known official Cooch Behar posts keep stable IDs and all reviewed detail.
+        p=(post+" "+programme).lower()
+        if "staff nurse" in p and "nuhm" in p and "purulia" not in p:ident="cooch-nuhm-2026-11-26"
+        elif "staff nurse" in p and "hcp" in p:ident="cooch-hcp-2026-11-26"
+        elif "community nurse" in p and "nmhp" in p:ident="cooch-nmhp-2026-11-26"
+        else:ident="wbhealth-"+hashlib.sha256(("|".join(key)).encode()).hexdigest()[:16]
+        first=history.setdefault(ident,TODAY)
+        if ident.startswith("wbhealth-"):
+            try:
+                if (NOW.date()-__import__("datetime").date.fromisoformat(first)).days>45:continue
+            except ValueError:continue
+        found.append({"id":ident,"name":post+" — "+programme,"post":post,"org":"West Bengal Health — "+programme,
+            "state":"West Bengal","category":"State","verification":"needs_review",
+            "is_open_confirmed":False,"registration_open_confirmed":True,"seats":None,
+            "ur":None,"fee":None,"pay":None,"age":None,
+            "eligibility":"Registration window confirmed on official WB Health portal; post-specific education, domicile, category and other requirements still need verification in the full notification.",
+            "medical":"Not verified","apply_url":source["url"],"notice_url":source["url"],
+            "registration_deadline":registration,"deadline":registration,"first_seen":first,
+            "last_seen":TODAY,"source_url":source["url"]})
+    return found
+
 def discover(source,history):
+    if source.get('kind')=='wbhealth_portal':return discover_wbhealth(source,history)
     req=Request(source["url"],headers={"User-Agent":"Mozilla/5.0","Accept":"text/html"})
     with urlopen(req,timeout=12,context=ssl.create_default_context()) as res:
         if "html" not in res.headers.get("Content-Type",""):raise ValueError("source is not HTML")
@@ -116,7 +166,10 @@ def main():
         previous=read("data/"+target+".json",{"vacancies":[]}).get("vacancies",[])
         records={j["id"]:j for j in previous if j.get("id") and keep(j)}
         for j in new[target]:
-            if j["id"] in records:records[j["id"]]["last_seen"]=TODAY
+            if j["id"] in records:
+                records[j["id"]]["last_seen"]=TODAY
+                records[j["id"]]["registration_deadline"]=j.get("registration_deadline") or records[j["id"]].get("registration_deadline")
+                records[j["id"]]["registration_open_confirmed"]=j.get("registration_open_confirmed",records[j["id"]].get("registration_open_confirmed",False))
             else:records[j["id"]]=j
         records=sorted([j for j in records.values() if keep(j)],key=lambda j:(j.get("deadline") or "9999",j.get("name","")))
         counts[target]=len(records)
