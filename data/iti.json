@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-04T02:53:24.296Z",
-  "disclaimer": "Verified openings and their essential requirements are sourced from official notices; medical fitness and individual eligibility remain subject to recruiting authority. Generic recruitment notices that duplicate verified post records are suppressed.",
+  "updated_at": "2026-12-04T08:25:20.478088+05:30",
+  "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
       "id": "dsssb-06-2026-mts-higher-edu",
@@ -162,6 +162,33 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
       "last_verified_at": "2026-12-04"
+    },
+    {
+      "id": "notice-f9defd4c10747e5420",
+      "target": "iti",
+      "name": "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
+      "post": "ASSISTANT TRAINING OFFICER (STENOGRAPHY- ENGLISH) & JUNIOR TECHNICAL ASSISTANT (TEXTILE DEPARTMENT) (TAMIL NADU EMPLOYMENT TRAINING SUBORDINATE SERVICE & TAMIL NADU GENERAL SUBORDI",
+      "org": "Tamil Nadu Public Service Commission",
+      "state": "Tamil Nadu",
+      "category": "State",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://www.tnpsc.gov.in/english/notification.aspx",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "source_url": "https://www.tnpsc.gov.in/",
+      "extraction_status": "needs_post_specific_notice_url"
     }
   ]
 }

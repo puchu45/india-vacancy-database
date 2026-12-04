@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T08:08:26.478558+05:30",
-  "last_success_at": "2026-12-04T08:08:26.478558+05:30",
-  "source_count": 57,
-  "source_success_count": 25,
-  "source_failed_count": 32,
+  "last_attempt_at": "2026-12-04T08:25:20.478088+05:30",
+  "last_success_at": "2026-12-04T08:25:20.478088+05:30",
+  "source_count": 59,
+  "source_success_count": 28,
+  "source_failed_count": 31,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 6,
+    "iti": 7,
     "nursing": 5
   },
   "source_results": [
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -52,9 +52,19 @@
       "candidates": 0
     },
     {
+      "source": "Bihar Public Service Commission Advertisements",
+      "ok": true,
+      "candidates": 0
+    },
+    {
       "source": "C-DAC Current Openings",
       "ok": true,
       "candidates": 1
+    },
+    {
+      "source": "CSIR Recruitment Opportunities",
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Chhattisgarh Public Service Commission",
@@ -188,8 +198,8 @@
     },
     {
       "source": "Odisha OSSSC",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Odisha Public Service Commission",
