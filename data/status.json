@@ -5,8 +5,8 @@
   "source_count": 12,
   "source_success_count": 7,
   "record_counts": {
-    "iti": 0,
-    "nursing": 0
+    "iti": 1,
+    "nursing": 3
   },
   "source_results": [
     {
@@ -70,6 +70,7 @@
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     }
   ],
-  "coverage_notice": "12 selected official pages; not exhaustive across India. Sources may be inaccessible or require manual PDF inspection.",
-  "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed."
+  "coverage_notice": "Automated scan reached 7 of 12 selected official pages and found no matches. Four additional post-level leads linked to official recruitment notices have been added for review; these are NOT confirmed eligible or currently open.",
+  "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed.",
+  "manual_review_records_added_at": "2026-12-04T07:40:00+05:30"
 }
