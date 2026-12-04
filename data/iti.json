@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-04T07:30:05.528419+05:30",
-  "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
-  "vacancies": []
+  "updated_at": "2026-12-04T07:40:00+05:30",
+  "disclaimer": "Official recruitment pages linked; individual post criteria require verification. Status is not confirmed open. Deadlines are based on available official notices and should be checked.",
+  "vacancies": [
+    {
+      "id": "dsssb-advt-06-2026-mts",
+      "name": "DSSSB Combined Examination 2026 — Advertisement 06/2026",
+      "post": "Multi-Tasking Staff (post-specific eligibility must be checked)",
+      "org": "DSSSB",
+      "state": "Delhi",
+      "category": "State",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": "See official notification",
+      "ur": "See official notification",
+      "fee": "See official notification",
+      "pay": "See official notification",
+      "age": "See official notification",
+      "eligibility": "Check the post-specific minimum education, age, category and medical conditions. B.Tech IT does not independently establish eligibility.",
+      "medical": "Height and colour-vision criteria not verified",
+      "deadline": "2026-12-11",
+      "registration_deadline": "2026-12-11",
+      "notice_url": "https://dsssb.delhi.gov.in/dsssb/vacancy-notice-advertisement-no-062026-combined-examinations-2026-post-junior-engineer-0",
+      "apply_url": "https://dsssbonline.nic.in/",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
+    }
+  ]
 }
