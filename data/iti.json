@@ -136,6 +136,32 @@
       "last_seen": "2026-12-04",
       "last_verified_at": "2026-12-04",
       "closing_time": "17:00 IST"
+    },
+    {
+      "id": "bpsc-aedo-16-2026",
+      "name": "BPSC AEDO Recruitment 2026 — Advertisement 16/2026",
+      "post": "Assistant Education Development Officer (AEDO)",
+      "org": "Bihar Public Service Commission (Education Department)",
+      "state": "Bihar",
+      "category": "State",
+      "seats": 935,
+      "ur": 374,
+      "fee": "₹100 examination fee; ₹200 extra biometric charge if Aadhaar not provided, plus banking fees",
+      "pay": "Pay Level 5; initial basic pay ₹29,200/month",
+      "age": "Minimum 21 as of 01-08-2026; UR male maximum 37 as of 01-08-2025 (official advertisement uses different dates)",
+      "eligibility": "Any Bachelor's degree from a recognised university (B.Tech IT meets education criterion). Indian citizens may apply; Bihar-only reservation concessions are not available to non-Bihar residents. Individual medical fitness/other appointment conditions must still be checked.",
+      "medical": "No minimum height or mandatory normal colour vision specified in reviewed recruitment requirements; confirm appointment medical rules with authority.",
+      "registration_deadline": "2026-12-31",
+      "deadline": "2026-12-31",
+      "notification_date": "2026-11-26",
+      "verification": "verified",
+      "is_open_confirmed": true,
+      "apply_url": "https://bpsconline.bihar.gov.in/",
+      "notice_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-zjoft8.pdf",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "last_verified_at": "2026-12-04"
     }
   ]
 }
