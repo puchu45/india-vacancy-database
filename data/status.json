@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T07:30:05.528419+05:30",
-  "last_success_at": "2026-12-04T07:30:05.528419+05:30",
-  "source_count": 12,
-  "source_success_count": 7,
+  "last_attempt_at": "2026-12-04T07:41:28.980782+05:30",
+  "last_success_at": "2026-12-04T07:41:28.980782+05:30",
+  "source_count": 22,
+  "source_success_count": 13,
   "record_counts": {
     "iti": 1,
     "nursing": 3
@@ -41,8 +41,8 @@
     },
     {
       "source": "UPSC",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "BPSC",
@@ -68,9 +68,58 @@
       "source": "PGIMER",
       "ok": false,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "source": "WB Health",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "AIIMS Exams",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Odisha OSSSC",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "source": "Tamil Nadu MRB",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Kerala PSC",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Bihar BTSC",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Rajasthan RSSB",
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "SSC",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "IBPS",
+      "ok": true,
+      "candidates": 0
+    },
+    {
+      "source": "Railway RRB",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     }
   ],
-  "coverage_notice": "Automated scan reached 7 of 12 selected official pages and found no matches. Four additional post-level leads linked to official recruitment notices have been added for review; these are NOT confirmed eligible or currently open.",
-  "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed.",
-  "manual_review_records_added_at": "2026-12-04T07:40:00+05:30"
+  "coverage_notice": "Selected official pages, not exhaustive. Linked PDF inspection only classifies leads; open registration and eligibility still require review.",
+  "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed."
 }
