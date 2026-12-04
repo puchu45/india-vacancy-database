@@ -522,5 +522,43 @@
     ],
     "source_type": "state_psc",
     "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "ISRO Current Opportunities",
+    "url": "https://www.isro.gov.in/ViewAllOpportunities.html",
+    "state": "India",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "central_recruitment"
+  },
+  {
+    "name": "DRDO Vacancies",
+    "url": "https://www.drdo.gov.in/drdo/offerings/vacancies",
+    "state": "India",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "central_recruitment"
+  },
+  {
+    "name": "C-DAC Current Openings",
+    "url": "https://cdac.in/index.aspx?PC=esb004&id=current_jobs",
+    "state": "India",
+    "targets": [
+      "iti"
+    ],
+    "source_type": "central_recruitment"
+  },
+  {
+    "name": "NIELIT Government Recruitment",
+    "url": "https://recruitment-delhi.nielit.gov.in/",
+    "state": "India",
+    "targets": [
+      "iti"
+    ],
+    "source_type": "central_recruitment"
   }
 ]
