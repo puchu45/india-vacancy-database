@@ -225,5 +225,302 @@
     "targets": [
       "iti"
     ]
+  },
+  {
+    "name": "Andhra Pradesh Public Service Commission",
+    "url": "https://psc.ap.gov.in/",
+    "state": "Andhra Pradesh",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Arunachal Pradesh Public Service Commission",
+    "url": "https://appsc.gov.in/",
+    "state": "Arunachal Pradesh",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Assam Public Service Commission",
+    "url": "https://apsc.nic.in/",
+    "state": "Assam",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Chhattisgarh Public Service Commission",
+    "url": "https://psc.cg.gov.in/",
+    "state": "Chhattisgarh",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Goa Public Service Commission",
+    "url": "https://gpsc.goa.gov.in/",
+    "state": "Goa",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Gujarat Public Service Commission",
+    "url": "https://gpsc.gujarat.gov.in/",
+    "state": "Gujarat",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Haryana Public Service Commission",
+    "url": "https://hpsc.gov.in/",
+    "state": "Haryana",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Himachal Pradesh Public Service Commission",
+    "url": "https://hppsc.hp.gov.in/",
+    "state": "Himachal Pradesh",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Jammu and Kashmir Public Service Commission",
+    "url": "https://jkpsc.nic.in/",
+    "state": "Jammu and Kashmir",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Jharkhand Public Service Commission",
+    "url": "https://www.jpsc.gov.in/",
+    "state": "Jharkhand",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Karnataka Public Service Commission",
+    "url": "https://kpsc.kar.nic.in/",
+    "state": "Karnataka",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Madhya Pradesh Public Service Commission",
+    "url": "https://mppsc.mp.gov.in/",
+    "state": "Madhya Pradesh",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Maharashtra Public Service Commission",
+    "url": "https://mpsc.gov.in/",
+    "state": "Maharashtra",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Manipur Public Service Commission",
+    "url": "https://mpscmanipur.gov.in/",
+    "state": "Manipur",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Meghalaya Public Service Commission",
+    "url": "https://mpsc.meghalaya.gov.in/",
+    "state": "Meghalaya",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Mizoram Public Service Commission",
+    "url": "https://mpsc.mizoram.gov.in/",
+    "state": "Mizoram",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Nagaland Public Service Commission",
+    "url": "https://npsc.nagaland.gov.in/",
+    "state": "Nagaland",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Odisha Public Service Commission",
+    "url": "https://www.opsc.gov.in/",
+    "state": "Odisha",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Punjab Public Service Commission",
+    "url": "https://www.ppsc.gov.in/",
+    "state": "Punjab",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Rajasthan Public Service Commission",
+    "url": "https://rpsc.rajasthan.gov.in/",
+    "state": "Rajasthan",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Sikkim Public Service Commission",
+    "url": "https://spsc.sikkim.gov.in/",
+    "state": "Sikkim",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Tamil Nadu Public Service Commission",
+    "url": "https://www.tnpsc.gov.in/",
+    "state": "Tamil Nadu",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Telangana Public Service Commission",
+    "url": "https://www.tspsc.gov.in/",
+    "state": "Telangana",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Tripura Public Service Commission",
+    "url": "https://tpsc.tripura.gov.in/",
+    "state": "Tripura",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Uttar Pradesh Public Service Commission",
+    "url": "https://uppsc.up.nic.in/",
+    "state": "Uttar Pradesh",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "Uttarakhand Public Service Commission",
+    "url": "https://psc.uk.gov.in/",
+    "state": "Uttarakhand",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
+  },
+  {
+    "name": "West Bengal Public Service Commission",
+    "url": "https://psc.wb.gov.in/",
+    "state": "West Bengal",
+    "targets": [
+      "iti",
+      "nursing"
+    ],
+    "source_type": "state_psc",
+    "directory_reference": "https://www.upsc.gov.in/external-links/state-public-service-commissions"
   }
 ]
