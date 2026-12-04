@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T08:03:11.223708+05:30",
-  "last_success_at": "2026-12-04T08:03:11.223708+05:30",
+  "last_attempt_at": "2026-12-04T08:08:26.478558+05:30",
+  "last_success_at": "2026-12-04T08:08:26.478558+05:30",
   "source_count": 57,
   "source_success_count": 25,
   "source_failed_count": 32,
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -103,8 +103,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -138,8 +138,8 @@
     },
     {
       "source": "Jharkhand Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Karnataka Public Service Commission",

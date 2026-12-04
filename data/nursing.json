@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-04T08:03:11.223708+05:30",
+  "updated_at": "2026-12-04T08:08:26.478558+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -111,7 +111,8 @@
       "deadline": "2026-12-15",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://hr.wbhealth.gov.in/Index.aspx"
+      "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "extraction_status": "needs_post_specific_notice_url"
     },
     {
       "id": "wbhealth-6a8013a8764ebad0",
@@ -136,7 +137,8 @@
       "deadline": "2026-12-15",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://hr.wbhealth.gov.in/Index.aspx"
+      "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "extraction_status": "needs_post_specific_notice_url"
     }
   ]
 }

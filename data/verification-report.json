@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-04T08:09:21.151048+05:30",
+  "outcomes": [
+    {
+      "target": "iti",
+      "id": "notice-f9defd4c10747e5420",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "iti",
+      "id": "notice-a8f7786812f2e37af4",
+      "outcome": "fields_found",
+      "fields": [
+        "seats"
+      ]
+    },
+    {
+      "target": "nursing",
+      "id": "wbhealth-edd51cf714454be0",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "nursing",
+      "id": "wbhealth-6a8013a8764ebad0",
+      "outcome": "needs_post_specific_notice_url"
+    }
+  ],
+  "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."
+}

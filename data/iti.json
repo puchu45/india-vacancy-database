@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-04T08:03:11.223708+05:30",
+  "updated_at": "2026-12-04T08:08:26.478558+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -135,7 +135,8 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
       "source_url": "https://www.tnpsc.gov.in/",
-      "registration_open_confirmed": false
+      "registration_open_confirmed": false,
+      "extraction_status": "needs_post_specific_notice_url"
     },
     {
       "id": "notice-a8f7786812f2e37af4",
@@ -161,7 +162,20 @@
       "registration_deadline": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "source_url": "https://circot.icar.gov.in/"
+      "source_url": "https://circot.icar.gov.in/",
+      "registration_open_confirmed": false,
+      "extracted_fields": {
+        "seats": {
+          "value": "Notification for ICAR Combined Examination–2026 (T-3 & T-4 Posts) Back to previous page",
+          "evidence": "Notification for ICAR Combined Examination–2026 (T-3 & T-4 Posts) Back to previous page",
+          "line": 85
+        }
+      },
+      "extraction_status": "fields_found",
+      "extraction_checked_at": "2026-12-04",
+      "extraction_document_type": "html",
+      "extraction_pages_read": 1,
+      "eligibility_review_required": true
     }
   ]
 }
