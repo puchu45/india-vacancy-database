@@ -1,5 +1,15 @@
 [
   {
+    "name": "West Bengal Health live application portal",
+    "url": "https://hr.wbhealth.gov.in/Index.aspx",
+    "state": "West Bengal",
+    "targets": [
+      "nursing",
+      "iti"
+    ],
+    "kind": "wbhealth_portal"
+  },
+  {
     "name": "Cooch Behar",
     "url": "https://coochbehar.gov.in/notice_category/recruitment/",
     "state": "West Bengal",
