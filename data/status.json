@@ -1,14 +1,19 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T07:41:28.980782+05:30",
-  "last_success_at": "2026-12-04T07:41:28.980782+05:30",
-  "source_count": 22,
-  "source_success_count": 13,
+  "last_attempt_at": "2026-12-04T07:48:44.684351+05:30",
+  "last_success_at": "2026-12-04T07:48:44.684351+05:30",
+  "source_count": 23,
+  "source_success_count": 14,
   "record_counts": {
     "iti": 2,
-    "nursing": 3
+    "nursing": 5
   },
   "source_results": [
+    {
+      "source": "West Bengal Health live application portal",
+      "ok": true,
+      "candidates": 6
+    },
     {
       "source": "Cooch Behar",
       "ok": true,
@@ -120,7 +125,6 @@
       "error": "HTTP Error 404: Not Found"
     }
   ],
-  "coverage_notice": "Five post-specific vacancy cards have currently reviewed official registration windows (2 DSSSB, 3 Cooch Behar). Last automated scan's source count may differ from configuration until the next run. India-wide coverage and eligibility verification remain incomplete.",
-  "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed.",
-  "reviewed_update_at": "2026-12-04T07:55:00+05:30"
+  "coverage_notice": "Selected official pages, not exhaustive. Linked PDF inspection only classifies leads; open registration and eligibility still require review.",
+  "automation": "GitHub Actions scheduled for 08:00 IST; execution can be delayed."
 }

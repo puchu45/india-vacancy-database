@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-04T07:50:00+05:30",
-  "disclaimer": "Official WB Health application portal shows online recruitment through 15 December, but new registration closes 14 December. Eligibility is conditional on the full original notice and personal documents. Site monitoring is not nationwide exhaustive.",
+  "updated_at": "2026-12-04T07:48:44.684351+05:30",
+  "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
       "id": "cooch-nuhm-2026-11-26",
@@ -29,7 +29,8 @@
       "last_seen": "2026-12-04",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "last_verified_at": "2026-12-04"
+      "last_verified_at": "2026-12-04",
+      "registration_open_confirmed": true
     },
     {
       "id": "cooch-hcp-2026-11-26",
@@ -56,7 +57,8 @@
       "last_seen": "2026-12-04",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "last_verified_at": "2026-12-04"
+      "last_verified_at": "2026-12-04",
+      "registration_open_confirmed": true
     },
     {
       "id": "cooch-nmhp-2026-11-26",
@@ -83,7 +85,58 @@
       "last_seen": "2026-12-04",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "last_verified_at": "2026-12-04"
+      "last_verified_at": "2026-12-04",
+      "registration_open_confirmed": true
+    },
+    {
+      "id": "wbhealth-edd51cf714454be0",
+      "name": "Staff Nurse Urban  XV FC S24 Pgs 2026 — XV FC HG S24Pgs",
+      "post": "Staff Nurse Urban  XV FC S24 Pgs 2026",
+      "org": "West Bengal Health — XV FC HG S24Pgs",
+      "state": "West Bengal",
+      "category": "State",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "registration_open_confirmed": true,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Registration window confirmed on official WB Health portal; post-specific education, domicile, category and other requirements still need verification in the full notification.",
+      "medical": "Not verified",
+      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "notice_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "registration_deadline": "2026-12-15",
+      "deadline": "2026-12-15",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "source_url": "https://hr.wbhealth.gov.in/Index.aspx"
+    },
+    {
+      "id": "wbhealth-6a8013a8764ebad0",
+      "name": "Staff nurse Polyclinic XV FC S24 Pgs 2026 — XV FC HG S24Pgs",
+      "post": "Staff nurse Polyclinic XV FC S24 Pgs 2026",
+      "org": "West Bengal Health — XV FC HG S24Pgs",
+      "state": "West Bengal",
+      "category": "State",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "registration_open_confirmed": true,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Registration window confirmed on official WB Health portal; post-specific education, domicile, category and other requirements still need verification in the full notification.",
+      "medical": "Not verified",
+      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "notice_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "registration_deadline": "2026-12-15",
+      "deadline": "2026-12-15",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "source_url": "https://hr.wbhealth.gov.in/Index.aspx"
     }
   ]
 }
