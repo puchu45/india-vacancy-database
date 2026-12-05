@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-04T19:13:16.160422+05:30",
-  "last_success_at": "2026-12-04T19:13:16.160422+05:30",
+  "last_attempt_at": "2026-12-05T08:20:49.874850+05:30",
+  "last_success_at": "2026-12-05T08:20:49.874850+05:30",
   "source_count": 59,
-  "source_success_count": 28,
-  "source_failed_count": 31,
+  "source_success_count": 26,
+  "source_failed_count": 33,
   "coverage_complete": false,
   "record_counts": {
     "iti": 8,
-    "nursing": 5
+    "nursing": 11
   },
   "source_results": [
     {
@@ -48,8 +48,8 @@
     },
     {
       "source": "Bihar BTSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "The read operation timed out"
     },
     {
       "source": "Bihar Public Service Commission Advertisements",
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",

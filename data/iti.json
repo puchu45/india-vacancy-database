@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-05T08:20:11+05:30",
+  "updated_at": "2026-12-05T08:20:49.874850+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -216,21 +216,10 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
     }
-  ],
-  "last_review_at": "2026-12-05T08:20:11+05:30",
-  "daily_review": {
-    "date": "2026-12-05",
-    "review_status": "completed_with_no_new_fully_verified_eligible_posts",
-    "new_fully_verified_posts": 0,
-    "notes": "Morning government vacancy watch completed but its automated GitHub publishing step failed. The existing records were retained. Delhi University Faculty of Technology notice has experience/post-specific requirements; Jamia Millia Islamia non-teaching advertisement needs post-level verification. This is a manual review log, NOT a fresh successful nationwide scan.",
-    "official_notices_checked": [
-      "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf"
-    ]
-  }
+  ]
 }

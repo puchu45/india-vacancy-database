@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T19:14:07.694708+05:30",
+  "checked_at": "2026-12-05T08:21:43.298274+05:30",
   "outcomes": [
     {
       "target": "iti",
@@ -14,6 +14,11 @@
     {
       "target": "nursing",
       "id": "wbhealth-6a8013a8764ebad0",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "nursing",
+      "id": "s24-nuhm-nurse-2026-12-04",
       "outcome": "needs_post_specific_notice_url"
     }
   ],
