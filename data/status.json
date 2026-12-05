@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-05T16:27:58.617356+05:30",
-  "last_success_at": "2026-12-05T16:27:58.617356+05:30",
+  "last_attempt_at": "2026-12-05T16:53:47.525780+05:30",
+  "last_success_at": "2026-12-05T16:53:47.525780+05:30",
   "source_count": 59,
   "source_success_count": 27,
   "source_failed_count": 32,
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -148,13 +148,13 @@
     },
     {
       "source": "Jharkhand Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Karnataka Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Kerala PSC",
