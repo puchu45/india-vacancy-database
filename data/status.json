@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-05T16:53:47.525780+05:30",
-  "last_success_at": "2026-12-05T16:53:47.525780+05:30",
+  "last_attempt_at": "2026-12-06T16:08:36.745554+05:30",
+  "last_success_at": "2026-12-06T16:08:36.745554+05:30",
   "source_count": 59,
   "source_success_count": 27,
   "source_failed_count": 32,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 8,
+    "iti": 10,
     "nursing": 11
   },
   "source_results": [
@@ -59,7 +59,7 @@
     {
       "source": "C-DAC Current Openings",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "CSIR Recruitment Opportunities",

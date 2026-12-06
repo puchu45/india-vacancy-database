@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-05T16:53:47.525780+05:30",
+  "updated_at": "2026-12-06T16:08:36.745554+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -101,7 +101,7 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "last_verified_at": "2026-12-05",
@@ -129,7 +129,7 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "last_verified_at": "2026-12-05",
@@ -157,7 +157,7 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "last_verified_at": "2026-12-05",
@@ -212,7 +212,7 @@
       "registration_deadline": "2026-12-15",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "needs_post_specific_notice_url"
     },
@@ -238,7 +238,7 @@
       "registration_deadline": "2026-12-15",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "needs_post_specific_notice_url"
     },
