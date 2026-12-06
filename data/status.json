@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-06T16:08:36.745554+05:30",
-  "last_success_at": "2026-12-06T16:08:36.745554+05:30",
+  "last_attempt_at": "2026-12-06T16:45:04.686861+05:30",
+  "last_success_at": "2026-12-06T16:45:04.686861+05:30",
   "source_count": 59,
   "source_success_count": 27,
   "source_failed_count": 32,
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": false,
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -273,8 +273,8 @@
     },
     {
       "source": "UPSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "The read operation timed out"
     },
     {
       "source": "Uttar Pradesh Public Service Commission",
