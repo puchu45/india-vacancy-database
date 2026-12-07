@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-06T16:45:04.686861+05:30",
+  "updated_at": "2026-12-07T08:16:05+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -276,6 +276,33 @@
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
+    },
+    {
+      "id": "csir-npl-rectt-05-2026-mts",
+      "name": "CSIR NPL Recruitment — Rectt./05/2026",
+      "post": "Multi-Tasking Staff",
+      "org": "CSIR National Physical Laboratory",
+      "state": "Delhi",
+      "category": "Central",
+      "seats": 25,
+      "ur": 12,
+      "fee": "₹500; SC/ST/PwBD/Women/Abroad/Transgender/Ex-servicemen exempt per notice and corrigendum",
+      "pay": "₹18,000–56,900 Level 1",
+      "age": "18–25 on 23 December 2026; relaxations subject to rules",
+      "eligibility": "Indian citizens; exact essential educational qualification not independently retrieved; verify before applying. MTS is not exclusively desk work.",
+      "medical": "Height, colour vision and domicile conditions not independently verified.",
+      "notification_date": null,
+      "registration_deadline": "2026-12-23",
+      "deadline": "2026-12-23",
+      "verification": "verified",
+      "is_open_confirmed": true,
+      "apply_url": "https://nplindia.org/wp-content/uploads/2026/11/application_MTS.pdf",
+      "notice_url": "https://nplindia.org/wp-content/uploads/2026/11/advt_MTS_2026.pdf#page=1",
+      "source_url": "https://nplindia.org/index.php/recruitments/",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "last_verified_at": "2026-12-07",
+      "application_note": "Postal application must reach NPL by deadline. Fee corrigendum dated 1 December: https://nplindia.org/wp-content/uploads/2026/12/Corrigendum.pdf"
     }
   ]
 }
