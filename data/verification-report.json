@@ -1,14 +1,9 @@
 {
-  "checked_at": "2026-12-06T16:45:56.946794+05:30",
+  "checked_at": "2026-12-07T17:20:57.050291+05:30",
   "outcomes": [
     {
       "target": "iti",
       "id": "notice-f9defd4c10747e5420",
-      "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "nursing",
-      "id": "s24-nuhm-nurse-2026-12-04",
       "outcome": "needs_post_specific_notice_url"
     },
     {
@@ -19,6 +14,11 @@
     {
       "target": "nursing",
       "id": "wbhealth-edd51cf714454be0",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "nursing",
+      "id": "s24-nuhm-nurse-2026-12-04",
       "outcome": "needs_post_specific_notice_url"
     }
   ],

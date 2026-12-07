@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-06T16:45:04.686861+05:30",
-  "last_success_at": "2026-12-06T16:45:04.686861+05:30",
+  "last_attempt_at": "2026-12-07T17:20:02.312913+05:30",
+  "last_success_at": "2026-12-07T17:20:02.312913+05:30",
   "source_count": 59,
-  "source_success_count": 27,
-  "source_failed_count": 32,
+  "source_success_count": 28,
+  "source_failed_count": 31,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 10,
+    "iti": 11,
     "nursing": 11
   },
   "source_results": [
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -59,7 +59,7 @@
     {
       "source": "C-DAC Current Openings",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "CSIR Recruitment Opportunities",
@@ -273,8 +273,8 @@
     },
     {
       "source": "UPSC",
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Uttar Pradesh Public Service Commission",
