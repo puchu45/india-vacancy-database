@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-07T17:20:02.312913+05:30",
-  "last_success_at": "2026-12-07T17:20:02.312913+05:30",
+  "last_attempt_at": "2026-12-07T17:57:54.993086+05:30",
+  "last_success_at": "2026-12-07T17:57:54.993086+05:30",
   "source_count": 59,
-  "source_success_count": 28,
-  "source_failed_count": 31,
+  "source_success_count": 26,
+  "source_failed_count": 33,
   "coverage_complete": false,
   "record_counts": {
     "iti": 11,
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -203,8 +203,8 @@
     },
     {
       "source": "Odisha Public Service Commission",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "source": "PGIMER",
