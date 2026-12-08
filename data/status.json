@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-07T17:57:54.993086+05:30",
-  "last_success_at": "2026-12-07T17:57:54.993086+05:30",
+  "last_attempt_at": "2026-12-08T18:59:30.056386+05:30",
+  "last_success_at": "2026-12-08T18:59:30.056386+05:30",
   "source_count": 59,
   "source_success_count": 26,
   "source_failed_count": 33,
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -144,7 +144,7 @@
     {
       "source": "Jammu and Kashmir Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Jharkhand Public Service Commission",
@@ -158,8 +158,8 @@
     },
     {
       "source": "Kerala PSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Madhya Pradesh Public Service Commission",
@@ -203,8 +203,8 @@
     },
     {
       "source": "Odisha Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "PGIMER",
@@ -294,12 +294,12 @@
     {
       "source": "WBHRB",
       "ok": false,
-      "error": "HTTP Error 526: <none>"
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
       "source": "West Bengal Health live application portal",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "source": "West Bengal Public Service Commission",
