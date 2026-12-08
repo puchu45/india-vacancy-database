@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-08T18:59:30.056386+05:30",
-  "last_success_at": "2026-12-08T18:59:30.056386+05:30",
+  "last_attempt_at": "2026-12-08T19:20:58.217814+05:30",
+  "last_success_at": "2026-12-08T19:20:58.217814+05:30",
   "source_count": 59,
-  "source_success_count": 26,
-  "source_failed_count": 33,
+  "source_success_count": 27,
+  "source_failed_count": 32,
   "coverage_complete": false,
   "record_counts": {
     "iti": 11,
@@ -158,8 +158,8 @@
     },
     {
       "source": "Kerala PSC",
-      "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Madhya Pradesh Public Service Commission",
