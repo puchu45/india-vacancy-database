@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-08T19:20:58.217814+05:30",
+  "updated_at": "2026-12-09T20:40:16.048204+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -299,7 +299,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false

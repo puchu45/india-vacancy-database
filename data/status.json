@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-08T19:20:58.217814+05:30",
-  "last_success_at": "2026-12-08T19:20:58.217814+05:30",
+  "last_attempt_at": "2026-12-09T20:40:16.048204+05:30",
+  "last_success_at": "2026-12-09T20:40:16.048204+05:30",
   "source_count": 59,
-  "source_success_count": 27,
-  "source_failed_count": 32,
+  "source_success_count": 28,
+  "source_failed_count": 31,
   "coverage_complete": false,
   "record_counts": {
     "iti": 11,
-    "nursing": 11
+    "nursing": 12
   },
   "source_results": [
     {
@@ -109,12 +109,12 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "IBPS",
-      "ok": false,
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "ICAR CIRCOT Official Notifications",

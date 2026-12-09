@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-09T08:45:25+05:30",
-  "disclaimer": "Mixed verification status; check each record and official notice. Some records retain earlier verification dates.",
+  "updated_at": "2026-12-09T20:40:16.048204+05:30",
+  "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
       "id": "nam-kollam-gnm-2026-12",
@@ -167,6 +167,33 @@
       "last_verified_at": "2026-12-09"
     },
     {
+      "id": "s24-cha-xvfc-2026-12-04",
+      "name": "South 24 Parganas NHM 2026",
+      "post": "Community Health Assistant Urban XV FC",
+      "org": "DH&FWS South 24 Parganas",
+      "state": "West Bengal",
+      "category": "State",
+      "verification": "verified",
+      "is_open_confirmed": true,
+      "registration_open_confirmed": true,
+      "seats": 21,
+      "ur": 11,
+      "fee": null,
+      "pay": "₹13,000/month",
+      "age": "21–40 on 01 Jan 2026",
+      "eligibility": "GNM or ANM recognised by INC; WBNC registration; Bengali proficiency and permanent South 24 Parganas district residence mandatory.",
+      "medical": "Not verified",
+      "exp": 0,
+      "deadline": "2026-12-16",
+      "registration_deadline": "2026-12-15",
+      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
+      "source_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "last_verified_at": "2026-12-09"
+    },
+    {
       "id": "wbhealth-edd51cf714454be0",
       "name": "Staff Nurse Urban  XV FC S24 Pgs 2026 — XV FC HG S24Pgs",
       "post": "Staff Nurse Urban  XV FC S24 Pgs 2026",
@@ -296,34 +323,38 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "extraction_status": "needs_post_specific_notice_url"
-    },
-    {
-      "id": "s24-cha-xvfc-2026-12-04",
-      "name": "South 24 Parganas NHM 2026",
-      "post": "Community Health Assistant Urban XV FC",
-      "org": "DH&FWS South 24 Parganas",
-      "state": "West Bengal",
-      "category": "State",
-      "verification": "verified",
-      "is_open_confirmed": true,
-      "registration_open_confirmed": true,
-      "seats": 21,
-      "ur": 11,
-      "fee": null,
-      "pay": "₹13,000/month",
-      "age": "21–40 on 01 Jan 2026",
-      "eligibility": "GNM or ANM recognised by INC; WBNC registration; Bengali proficiency and permanent South 24 Parganas district residence mandatory.",
-      "medical": "Not verified",
-      "exp": 0,
-      "deadline": "2026-12-16",
-      "registration_deadline": "2026-12-15",
-      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
-      "source_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "last_verified_at": "2026-12-09"
+      "extraction_status": "fields_found",
+      "extracted_fields": {
+        "education": {
+          "value": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
+          "evidence": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
+          "line": 9
+        },
+        "salary": {
+          "value": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
+          "evidence": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
+          "line": 19
+        },
+        "seats": {
+          "value": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
+          "evidence": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
+          "line": 8
+        },
+        "ur_seats": {
+          "value": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
+          "evidence": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
+          "line": 53
+        },
+        "age": {
+          "value": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
+          "evidence": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
+          "line": 36
+        }
+      },
+      "extraction_checked_at": "2026-12-09",
+      "extraction_document_type": "pdf",
+      "extraction_pages_read": 4,
+      "eligibility_review_required": true
     }
   ]
 }
