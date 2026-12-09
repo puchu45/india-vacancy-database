@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-09T20:40:16.048204+05:30",
-  "last_success_at": "2026-12-09T20:40:16.048204+05:30",
+  "last_attempt_at": "2026-12-09T21:18:23.971464+05:30",
+  "last_success_at": "2026-12-09T21:18:23.971464+05:30",
   "source_count": 59,
-  "source_success_count": 28,
-  "source_failed_count": 31,
+  "source_success_count": 27,
+  "source_failed_count": 32,
   "coverage_complete": false,
   "record_counts": {
     "iti": 11,
@@ -58,8 +58,8 @@
     },
     {
       "source": "C-DAC Current Openings",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "CSIR Recruitment Opportunities",
@@ -109,7 +109,7 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "IBPS",
