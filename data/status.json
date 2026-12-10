@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-09T21:18:23.971464+05:30",
-  "last_success_at": "2026-12-09T21:18:23.971464+05:30",
+  "last_attempt_at": "2026-12-10T22:32:15.308213+05:30",
+  "last_success_at": "2026-12-10T22:32:15.308213+05:30",
   "source_count": 59,
-  "source_success_count": 27,
-  "source_failed_count": 32,
+  "source_success_count": 28,
+  "source_failed_count": 31,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 11,
+    "iti": 12,
     "nursing": 12
   },
   "source_results": [
@@ -58,8 +58,8 @@
     },
     {
       "source": "C-DAC Current Openings",
-      "ok": false,
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "ok": true,
+      "candidates": 1
     },
     {
       "source": "CSIR Recruitment Opportunities",

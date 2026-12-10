@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-10T08:36:58+05:30",
+  "updated_at": "2026-12-10T22:32:15.308213+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -194,6 +194,122 @@
       "closing_time": "17:00 IST"
     },
     {
+      "id": "du-rp-327-2026-nd0501",
+      "name": "University of Delhi Faculty of Technology — R&P/327/2026",
+      "post": "Technical Assistant — Computer Engineering",
+      "org": "University of Delhi",
+      "state": "Delhi",
+      "category": "Central",
+      "seats": 1,
+      "ur": 1,
+      "fee": null,
+      "pay": "Pay Level 5",
+      "age": null,
+      "eligibility": "Post-specific degree, experience, domicile and category conditions not retrieved; B.Tech IT acceptance unconfirmed.",
+      "medical": "Height and colour vision requirements not verified.",
+      "notification_date": "2026-12-01",
+      "registration_deadline": "2026-12-22",
+      "deadline": "2026-12-22",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "apply_url": null,
+      "notice_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
+      "source_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "application_note": "Advertised deadline is 22 December or two weeks after Employment News publication, whichever is later. Actual registration start and direct application link not verified.",
+      "extracted_fields": {
+        "education": {
+          "value": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
+          "evidence": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
+          "line": 52
+        },
+        "salary": {
+          "value": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
+          "evidence": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
+          "line": 12
+        },
+        "seats": {
+          "value": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
+          "evidence": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
+          "line": 5
+        },
+        "ur_seats": {
+          "value": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
+          "evidence": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
+          "line": 14
+        },
+        "deadline_candidate": {
+          "value": "2026-12-22",
+          "evidence": "Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or within two weeks from the date of publication of the advertisement in the Employment News, whichever is later. Vacancies for Faculty of Technology (FOT):",
+          "line": 6
+        }
+      },
+      "extraction_status": "fields_found",
+      "extraction_checked_at": "2026-12-10",
+      "extraction_document_type": "pdf",
+      "extraction_pages_read": 2,
+      "eligibility_review_required": true
+    },
+    {
+      "id": "du-rp-327-2026-nd0401",
+      "name": "University of Delhi Faculty of Technology — R&P/327/2026",
+      "post": "Laboratory Assistant — Computer Engineering",
+      "org": "University of Delhi",
+      "state": "Delhi",
+      "category": "Central",
+      "seats": 2,
+      "ur": 1,
+      "fee": null,
+      "pay": "Pay Level 4",
+      "age": null,
+      "eligibility": "Post-specific degree, experience, domicile and category conditions not retrieved; B.Tech IT acceptance unconfirmed.",
+      "medical": "Height and colour vision requirements not verified.",
+      "notification_date": "2026-12-01",
+      "registration_deadline": "2026-12-22",
+      "deadline": "2026-12-22",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "apply_url": null,
+      "notice_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
+      "source_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "application_note": "Advertised deadline is 22 December or two weeks after Employment News publication, whichever is later. Actual registration start and direct application link not verified.",
+      "extracted_fields": {
+        "education": {
+          "value": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
+          "evidence": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
+          "line": 52
+        },
+        "salary": {
+          "value": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
+          "evidence": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
+          "line": 12
+        },
+        "seats": {
+          "value": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
+          "evidence": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
+          "line": 5
+        },
+        "ur_seats": {
+          "value": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
+          "evidence": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
+          "line": 14
+        },
+        "deadline_candidate": {
+          "value": "2026-12-22",
+          "evidence": "Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or within two weeks from the date of publication of the advertisement in the Employment News, whichever is later. Vacancies for Faculty of Technology (FOT):",
+          "line": 6
+        }
+      },
+      "extraction_status": "fields_found",
+      "extraction_checked_at": "2026-12-10",
+      "extraction_document_type": "pdf",
+      "extraction_pages_read": 2,
+      "eligibility_review_required": true
+    },
+    {
       "id": "csir-npl-rectt-05-2026-mts",
       "name": "CSIR NPL Recruitment — Rectt./05/2026",
       "post": "Multi-Tasking Staff",
@@ -269,62 +385,10 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
-    },
-    {
-      "id": "du-rp-327-2026-nd0501",
-      "name": "University of Delhi Faculty of Technology — R&P/327/2026",
-      "post": "Technical Assistant — Computer Engineering",
-      "org": "University of Delhi",
-      "state": "Delhi",
-      "category": "Central",
-      "seats": 1,
-      "ur": 1,
-      "fee": null,
-      "pay": "Pay Level 5",
-      "age": null,
-      "eligibility": "Post-specific degree, experience, domicile and category conditions not retrieved; B.Tech IT acceptance unconfirmed.",
-      "medical": "Height and colour vision requirements not verified.",
-      "notification_date": "2026-12-01",
-      "registration_deadline": "2026-12-22",
-      "deadline": "2026-12-22",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "apply_url": null,
-      "notice_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "source_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "application_note": "Advertised deadline is 22 December or two weeks after Employment News publication, whichever is later. Actual registration start and direct application link not verified."
-    },
-    {
-      "id": "du-rp-327-2026-nd0401",
-      "name": "University of Delhi Faculty of Technology — R&P/327/2026",
-      "post": "Laboratory Assistant — Computer Engineering",
-      "org": "University of Delhi",
-      "state": "Delhi",
-      "category": "Central",
-      "seats": 2,
-      "ur": 1,
-      "fee": null,
-      "pay": "Pay Level 4",
-      "age": null,
-      "eligibility": "Post-specific degree, experience, domicile and category conditions not retrieved; B.Tech IT acceptance unconfirmed.",
-      "medical": "Height and colour vision requirements not verified.",
-      "notification_date": "2026-12-01",
-      "registration_deadline": "2026-12-22",
-      "deadline": "2026-12-22",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "apply_url": null,
-      "notice_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "source_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "application_note": "Advertised deadline is 22 December or two weeks after Employment News publication, whichever is later. Actual registration start and direct application link not verified."
     }
   ]
 }

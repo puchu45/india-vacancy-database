@@ -1,10 +1,34 @@
 {
-  "checked_at": "2026-12-09T21:19:26.895620+05:30",
+  "checked_at": "2026-12-10T22:33:31.499233+05:30",
   "outcomes": [
     {
       "target": "iti",
       "id": "notice-f9defd4c10747e5420",
       "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "iti",
+      "id": "du-rp-327-2026-nd0401",
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary",
+        "seats",
+        "ur_seats",
+        "deadline_candidate"
+      ]
+    },
+    {
+      "target": "iti",
+      "id": "du-rp-327-2026-nd0501",
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary",
+        "seats",
+        "ur_seats",
+        "deadline_candidate"
+      ]
     },
     {
       "target": "nursing",

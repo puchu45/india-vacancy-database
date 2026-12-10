@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-09T21:18:23.971464+05:30",
+  "updated_at": "2026-12-10T22:32:15.308213+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -76,7 +76,7 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "last_verified_at": "2026-12-09",
@@ -104,7 +104,7 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "last_verified_at": "2026-12-09",
@@ -132,7 +132,7 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "last_verified_at": "2026-12-09",
@@ -215,7 +215,7 @@
       "registration_deadline": "2026-12-15",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "post_specific_notice_reviewed",
       "exp": 0,
@@ -243,7 +243,7 @@
       "registration_deadline": "2026-12-15",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "post_specific_notice_reviewed",
       "exp": 0,
@@ -321,7 +321,7 @@
       "registration_deadline": "2026-12-22",
       "deadline": "2026-12-23",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "fields_found",
       "extracted_fields": {
@@ -351,7 +351,7 @@
           "line": 36
         }
       },
-      "extraction_checked_at": "2026-12-09",
+      "extraction_checked_at": "2026-12-10",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 4,
       "eligibility_review_required": true
