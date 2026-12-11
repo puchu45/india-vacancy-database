@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-11T08:18:54+05:30",
+  "updated_at": "2026-12-11T23:57:22.874307+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -190,7 +190,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-10",
+      "extraction_checked_at": "2026-12-11",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true
@@ -248,7 +248,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-10",
+      "extraction_checked_at": "2026-12-11",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true
@@ -307,34 +307,6 @@
       "last_verified_at": "2026-12-04"
     },
     {
-      "id": "notice-f9defd4c10747e5420",
-      "target": "iti",
-      "name": "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
-      "post": "ASSISTANT TRAINING OFFICER (STENOGRAPHY- ENGLISH) & JUNIOR TECHNICAL ASSISTANT (TEXTILE DEPARTMENT) (TAMIL NADU EMPLOYMENT TRAINING SUBORDINATE SERVICE & TAMIL NADU GENERAL SUBORDI",
-      "org": "Tamil Nadu Public Service Commission",
-      "state": "Tamil Nadu",
-      "category": "State",
-      "tag": "NOTICE FOUND — VERIFY OPENING",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "seats": null,
-      "ur": null,
-      "fee": null,
-      "pay": null,
-      "age": null,
-      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
-      "medical": "Not verified",
-      "apply_url": null,
-      "notice_url": "https://www.tnpsc.gov.in/english/notification.aspx",
-      "deadline": null,
-      "registration_deadline": null,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-10",
-      "source_url": "https://www.tnpsc.gov.in/",
-      "extraction_status": "needs_post_specific_notice_url",
-      "registration_open_confirmed": false
-    },
-    {
       "id": "nitttr-kolkata-10-2026-27-office-assistant-technical",
       "name": "NITTTR Kolkata contractual recruitment — Advt 10/2026-27",
       "post": "Office Assistant (Technical)",
@@ -361,6 +333,34 @@
       "last_seen": "2026-12-11",
       "last_verified_at": "2026-12-11",
       "application_note": "Official index posted 8 December and lists open; notice pages 2–3 invite online applications through 31 December. Exact start date, category allocation and fees not specified. Form submission not tested."
+    },
+    {
+      "id": "notice-f9defd4c10747e5420",
+      "target": "iti",
+      "name": "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
+      "post": "ASSISTANT TRAINING OFFICER (STENOGRAPHY- ENGLISH) & JUNIOR TECHNICAL ASSISTANT (TEXTILE DEPARTMENT) (TAMIL NADU EMPLOYMENT TRAINING SUBORDINATE SERVICE & TAMIL NADU GENERAL SUBORDI",
+      "org": "Tamil Nadu Public Service Commission",
+      "state": "Tamil Nadu",
+      "category": "State",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://www.tnpsc.gov.in/english/notification.aspx",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-11",
+      "source_url": "https://www.tnpsc.gov.in/",
+      "extraction_status": "needs_post_specific_notice_url",
+      "registration_open_confirmed": false
     }
   ]
 }
