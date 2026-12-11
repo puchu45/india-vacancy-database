@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-11T23:57:22.874307+05:30",
-  "last_success_at": "2026-12-11T23:57:22.874307+05:30",
+  "last_attempt_at": "2026-12-12T00:25:10.652155+05:30",
+  "last_success_at": "2026-12-12T00:25:10.652155+05:30",
   "source_count": 59,
   "source_success_count": 28,
   "source_failed_count": 31,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 11,
-    "nursing": 12
+    "iti": 9,
+    "nursing": 11
   },
   "source_results": [
     {
