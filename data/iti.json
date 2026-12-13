@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-12T23:05:54.718729+05:30",
+  "updated_at": "2026-12-13T21:49:02.036866+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -137,11 +137,12 @@
           "line": 6
         }
       },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-12",
+      "extraction_status": "fetch_failed",
+      "extraction_checked_at": "2026-12-13",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "extraction_error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "du-rp-327-2026-nd0401",
@@ -195,11 +196,12 @@
           "line": 6
         }
       },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-12",
+      "extraction_status": "fetch_failed",
+      "extraction_checked_at": "2026-12-13",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "extraction_error": "The read operation timed out"
     },
     {
       "id": "csir-npl-rectt-05-2026-mts",
@@ -305,7 +307,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
