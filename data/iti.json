@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-13T21:49:02.036866+05:30",
+  "updated_at": "2026-12-13T22:24:21.577869+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -137,7 +137,7 @@
           "line": 6
         }
       },
-      "extraction_status": "fetch_failed",
+      "extraction_status": "fields_found",
       "extraction_checked_at": "2026-12-13",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
@@ -196,7 +196,7 @@
           "line": 6
         }
       },
-      "extraction_status": "fetch_failed",
+      "extraction_status": "fields_found",
       "extraction_checked_at": "2026-12-13",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T21:51:09.117367+05:30",
+  "checked_at": "2026-12-13T22:26:29.411525+05:30",
   "outcomes": [
     {
       "target": "iti",
@@ -9,14 +9,26 @@
     {
       "target": "iti",
       "id": "du-rp-327-2026-nd0501",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 503: Service Unavailable"
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary",
+        "seats",
+        "ur_seats",
+        "deadline_candidate"
+      ]
     },
     {
       "target": "iti",
       "id": "du-rp-327-2026-nd0401",
-      "outcome": "fetch_failed",
-      "error": "The read operation timed out"
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary",
+        "seats",
+        "ur_seats",
+        "deadline_candidate"
+      ]
     },
     {
       "target": "nursing",
