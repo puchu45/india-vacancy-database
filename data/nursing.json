@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-14T23:15:44.360598+05:30",
+  "updated_at": "2026-12-14T23:47:37.376103+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -331,9 +331,39 @@
       "source_url": "https://hr.wbhealth.gov.in/ApplicantLogin/Index.aspx",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "extraction_status": "fetch_failed",
+      "extraction_status": "fields_found",
       "extraction_error": "<urlopen error timed out>",
-      "extraction_checked_at": "2026-12-14"
+      "extraction_checked_at": "2026-12-14",
+      "extracted_fields": {
+        "education": {
+          "value": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
+          "evidence": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
+          "line": 9
+        },
+        "salary": {
+          "value": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
+          "evidence": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
+          "line": 19
+        },
+        "seats": {
+          "value": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
+          "evidence": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
+          "line": 8
+        },
+        "ur_seats": {
+          "value": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
+          "evidence": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
+          "line": 53
+        },
+        "age": {
+          "value": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
+          "evidence": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
+          "line": 36
+        }
+      },
+      "extraction_document_type": "pdf",
+      "extraction_pages_read": 4,
+      "eligibility_review_required": true
     },
     {
       "id": "wbhealth-d9997d776e1368d4",
@@ -359,7 +389,7 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-14",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "extraction_status": "fetch_failed",
+      "extraction_status": "fields_found",
       "extracted_fields": {
         "education": {
           "value": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",

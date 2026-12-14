@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T23:19:12.884722+05:30",
+  "checked_at": "2026-12-14T23:51:02.988498+05:30",
   "outcomes": [
     {
       "target": "iti",
@@ -32,15 +32,27 @@
     },
     {
       "target": "nursing",
-      "id": "purulia-cha-nuhm-2026-12-08",
-      "outcome": "fetch_failed",
-      "error": "<urlopen error timed out>"
+      "id": "wbhealth-d9997d776e1368d4",
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary",
+        "seats",
+        "ur_seats",
+        "age"
+      ]
     },
     {
       "target": "nursing",
-      "id": "wbhealth-d9997d776e1368d4",
-      "outcome": "fetch_failed",
-      "error": "<urlopen error timed out>"
+      "id": "purulia-cha-nuhm-2026-12-08",
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary",
+        "seats",
+        "ur_seats",
+        "age"
+      ]
     },
     {
       "target": "nursing",
