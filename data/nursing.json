@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-13T22:24:21.577869+05:30",
+  "updated_at": "2026-12-14T08:04:20+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -25,9 +25,9 @@
       "apply_url": null,
       "notice_url": "https://ipgmer.gov.in/pdf/notice/notice-03122026-7447.pdf",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-14",
       "source_url": "https://ipgmer.gov.in/pdf/notice/notice-03122026-7447.pdf",
-      "last_verified_at": "2026-12-05"
+      "last_verified_at": "2026-12-14"
     },
     {
       "id": "cooch-nuhm-2026-11-26",
@@ -51,10 +51,10 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "last_verified_at": "2026-12-09",
+      "last_verified_at": "2026-12-14",
       "registration_open_confirmed": true
     },
     {
@@ -79,10 +79,10 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "last_verified_at": "2026-12-09",
+      "last_verified_at": "2026-12-14",
       "registration_open_confirmed": true
     },
     {
@@ -107,10 +107,10 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/6758.pdf",
       "exp": 0,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "notification_date": "2026-11-26",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "last_verified_at": "2026-12-09",
+      "last_verified_at": "2026-12-14",
       "registration_open_confirmed": true
     },
     {
@@ -134,12 +134,12 @@
       "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-14",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "registration_deadline": "2026-12-15",
       "registration_open_confirmed": true,
       "extraction_status": "post_specific_notice_reviewed",
-      "last_verified_at": "2026-12-09"
+      "last_verified_at": "2026-12-14"
     },
     {
       "id": "s24-cha-xvfc-2026-12-04",
@@ -165,8 +165,8 @@
       "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
       "source_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "last_verified_at": "2026-12-09"
+      "last_seen": "2026-12-14",
+      "last_verified_at": "2026-12-14"
     },
     {
       "id": "wbhealth-edd51cf714454be0",
@@ -190,11 +190,11 @@
       "registration_deadline": "2026-12-15",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "post_specific_notice_reviewed",
       "exp": 0,
-      "last_verified_at": "2026-12-09"
+      "last_verified_at": "2026-12-14"
     },
     {
       "id": "wbhealth-6a8013a8764ebad0",
@@ -218,11 +218,11 @@
       "registration_deadline": "2026-12-15",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "post_specific_notice_reviewed",
       "exp": 0,
-      "last_verified_at": "2026-12-09"
+      "last_verified_at": "2026-12-14"
     },
     {
       "id": "malappuram-mlsp-2026-12-02",
@@ -245,9 +245,9 @@
       "apply_url": "https://forms.gle/XSfR9uPUh2HuC5iN6",
       "notice_url": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/document-236.pdf",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-14",
       "source_url": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/document-236.pdf",
-      "last_verified_at": "2026-12-05"
+      "last_verified_at": "2026-12-14"
     },
     {
       "id": "malappuram-palliative-2026-12-02",
@@ -270,9 +270,9 @@
       "apply_url": "https://forms.gle/56fjqsoyPMQqVDtS8",
       "notice_url": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/document-236.pdf",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-14",
       "source_url": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/document-236.pdf",
-      "last_verified_at": "2026-12-05"
+      "last_verified_at": "2026-12-14"
     },
     {
       "id": "wbhealth-d9997d776e1368d4",
@@ -296,7 +296,7 @@
       "registration_deadline": "2026-12-22",
       "deadline": "2026-12-23",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "fields_found",
       "extracted_fields": {
@@ -330,6 +330,58 @@
       "extraction_document_type": "pdf",
       "extraction_pages_read": 4,
       "eligibility_review_required": true
+    },
+    {
+      "id": "purulia-cha-nuhm-2026-12-08",
+      "name": "DH&FWS Purulia NHM 2026",
+      "post": "Community Health Assistant Urban NUHM",
+      "org": "DH&FWS Purulia",
+      "state": "West Bengal",
+      "category": "State",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "registration_open_confirmed": true,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official portal lists open registration; GNM, WBNC, district domicile, language and experience requirements not yet verified.",
+      "medical": "Not verified",
+      "exp": null,
+      "deadline": "2026-12-23",
+      "registration_deadline": "2026-12-22",
+      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment-04_-03-12-2026.pdf",
+      "source_url": "https://hr.wbhealth.gov.in/ApplicantLogin/Index.aspx",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "s24-cha-nuhm-2026-12-04",
+      "name": "DH&FWS South 24 Parganas NHM 2026",
+      "post": "Community Health Assistant Urban NUHM",
+      "org": "DH&FWS South 24 Parganas",
+      "state": "West Bengal",
+      "category": "State",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "registration_open_confirmed": true,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official portal lists open registration; GNM, WBNC, district domicile, language and experience requirements not yet verified.",
+      "medical": "Not verified",
+      "exp": null,
+      "deadline": "2026-12-16",
+      "registration_deadline": "2026-12-15",
+      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment_notification%20_NHM_S24Pgs%20dt.%2001%20Dec%2026.pdf",
+      "source_url": "https://hr.wbhealth.gov.in/ApplicantLogin/Index.aspx",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14"
     }
   ]
 }
