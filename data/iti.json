@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-13T22:24:21.577869+05:30",
+  "updated_at": "2026-12-14T23:15:44.360598+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -138,7 +138,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-13",
+      "extraction_checked_at": "2026-12-14",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true,
@@ -197,7 +197,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-13",
+      "extraction_checked_at": "2026-12-14",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true,
@@ -307,7 +307,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false

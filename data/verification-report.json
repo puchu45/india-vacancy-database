@@ -1,22 +1,10 @@
 {
-  "checked_at": "2026-12-13T22:26:29.411525+05:30",
+  "checked_at": "2026-12-14T23:19:12.884722+05:30",
   "outcomes": [
     {
       "target": "iti",
       "id": "notice-f9defd4c10747e5420",
       "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "iti",
-      "id": "du-rp-327-2026-nd0501",
-      "outcome": "fields_found",
-      "fields": [
-        "education",
-        "salary",
-        "seats",
-        "ur_seats",
-        "deadline_candidate"
-      ]
     },
     {
       "target": "iti",
@@ -31,16 +19,34 @@
       ]
     },
     {
-      "target": "nursing",
-      "id": "wbhealth-d9997d776e1368d4",
+      "target": "iti",
+      "id": "du-rp-327-2026-nd0501",
       "outcome": "fields_found",
       "fields": [
         "education",
         "salary",
         "seats",
         "ur_seats",
-        "age"
+        "deadline_candidate"
       ]
+    },
+    {
+      "target": "nursing",
+      "id": "purulia-cha-nuhm-2026-12-08",
+      "outcome": "fetch_failed",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "target": "nursing",
+      "id": "wbhealth-d9997d776e1368d4",
+      "outcome": "fetch_failed",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "target": "nursing",
+      "id": "s24-cha-nuhm-2026-12-04",
+      "outcome": "no_fields_found",
+      "fields": []
     }
   ],
   "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."

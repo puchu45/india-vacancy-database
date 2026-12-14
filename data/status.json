@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-13T22:24:21.577869+05:30",
-  "last_success_at": "2026-12-13T22:24:21.577869+05:30",
+  "last_attempt_at": "2026-12-14T23:15:44.360598+05:30",
+  "last_success_at": "2026-12-14T23:15:44.360598+05:30",
   "source_count": 59,
-  "source_success_count": 27,
-  "source_failed_count": 32,
+  "source_success_count": 26,
+  "source_failed_count": 33,
   "coverage_complete": false,
   "record_counts": {
     "iti": 9,
-    "nursing": 11
+    "nursing": 13
   },
   "source_results": [
     {
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -63,8 +63,8 @@
     },
     {
       "source": "CSIR Recruitment Opportunities",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
     },
     {
       "source": "Chhattisgarh Public Service Commission",
@@ -114,7 +114,7 @@
     {
       "source": "IBPS",
       "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
