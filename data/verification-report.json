@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T23:51:02.988498+05:30",
+  "checked_at": "2026-12-16T03:27:08.347966+05:30",
   "outcomes": [
     {
       "target": "iti",
@@ -53,12 +53,6 @@
         "ur_seats",
         "age"
       ]
-    },
-    {
-      "target": "nursing",
-      "id": "s24-cha-nuhm-2026-12-04",
-      "outcome": "no_fields_found",
-      "fields": []
     }
   ],
   "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."
