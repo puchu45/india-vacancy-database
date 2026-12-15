@@ -1,22 +1,10 @@
 {
-  "checked_at": "2026-12-16T03:27:08.347966+05:30",
+  "checked_at": "2026-12-16T04:00:11.202219+05:30",
   "outcomes": [
     {
       "target": "iti",
       "id": "notice-f9defd4c10747e5420",
       "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "iti",
-      "id": "du-rp-327-2026-nd0401",
-      "outcome": "fields_found",
-      "fields": [
-        "education",
-        "salary",
-        "seats",
-        "ur_seats",
-        "deadline_candidate"
-      ]
     },
     {
       "target": "iti",
@@ -31,8 +19,20 @@
       ]
     },
     {
+      "target": "iti",
+      "id": "du-rp-327-2026-nd0401",
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary",
+        "seats",
+        "ur_seats",
+        "deadline_candidate"
+      ]
+    },
+    {
       "target": "nursing",
-      "id": "wbhealth-d9997d776e1368d4",
+      "id": "purulia-cha-nuhm-2026-12-08",
       "outcome": "fields_found",
       "fields": [
         "education",
@@ -44,7 +44,7 @@
     },
     {
       "target": "nursing",
-      "id": "purulia-cha-nuhm-2026-12-08",
+      "id": "wbhealth-d9997d776e1368d4",
       "outcome": "fields_found",
       "fields": [
         "education",
