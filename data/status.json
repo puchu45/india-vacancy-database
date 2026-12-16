@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-16T03:58:00.874656+05:30",
-  "last_success_at": "2026-12-16T03:58:00.874656+05:30",
+  "last_attempt_at": "2026-12-16T19:07:27.126232+05:30",
+  "last_success_at": "2026-12-16T19:07:27.126232+05:30",
   "source_count": 59,
   "source_success_count": 27,
   "source_failed_count": 32,
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -109,7 +109,7 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "IBPS",
