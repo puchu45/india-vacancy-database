@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-16T19:22:19.368477+05:30",
+  "updated_at": "2026-12-17T14:10:06.866449+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -173,6 +173,32 @@
       "extraction_error": "<urlopen error timed out>",
       "exp": 0,
       "last_verified_at": "2026-12-17"
+    },
+    {
+      "id": "wbhealth-c72d1ddc0b2e7d39",
+      "name": "Staff Nurse - Urban Polyclinic_XVFC_Paschim Medinipur — Staff Nurse - Urban Polyclinic/1920/14.12.2026",
+      "post": "Staff Nurse - Urban Polyclinic_XVFC_Paschim Medinipur",
+      "org": "West Bengal Health — Staff Nurse - Urban Polyclinic/1920/14.12.2026",
+      "state": "West Bengal",
+      "category": "State",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "registration_open_confirmed": true,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Registration window confirmed on official WB Health portal; post-specific education, domicile, category and other requirements still need verification in the full notification.",
+      "medical": "Not verified",
+      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "notice_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "registration_deadline": "2026-12-30",
+      "deadline": "2026-12-30",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
+      "extraction_status": "needs_post_specific_notice_url"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T19:24:12.775513+05:30",
+  "checked_at": "2026-12-17T14:11:50.587318+05:30",
   "outcomes": [
     {
       "target": "iti",
@@ -32,27 +32,8 @@
     },
     {
       "target": "nursing",
-      "id": "wbhealth-d9997d776e1368d4",
-      "outcome": "fields_found",
-      "fields": [
-        "education",
-        "salary",
-        "seats",
-        "ur_seats",
-        "age"
-      ]
-    },
-    {
-      "target": "nursing",
-      "id": "purulia-cha-nuhm-2026-12-08",
-      "outcome": "fields_found",
-      "fields": [
-        "education",
-        "salary",
-        "seats",
-        "ur_seats",
-        "age"
-      ]
+      "id": "wbhealth-c72d1ddc0b2e7d39",
+      "outcome": "needs_post_specific_notice_url"
     }
   ],
   "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."
