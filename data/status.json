@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-17T14:36:19.693331+05:30",
-  "last_success_at": "2026-12-17T14:36:19.693331+05:30",
+  "last_attempt_at": "2026-12-18T14:03:25.155480+05:30",
+  "last_success_at": "2026-12-18T14:03:25.155480+05:30",
   "source_count": 59,
-  "source_success_count": 27,
-  "source_failed_count": 32,
+  "source_success_count": 25,
+  "source_failed_count": 34,
   "coverage_complete": false,
   "record_counts": {
     "iti": 13,
-    "nursing": 5
+    "nursing": 3
   },
   "source_results": [
     {
@@ -59,7 +59,7 @@
     {
       "source": "C-DAC Current Openings",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "CSIR Recruitment Opportunities",
@@ -109,17 +109,17 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "IBPS",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
     },
     {
       "source": "ICAR Recruitment",
@@ -243,8 +243,8 @@
     },
     {
       "source": "SSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Sikkim Public Service Commission",
