@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-18T14:31:46.050304+05:30",
-  "last_success_at": "2026-12-18T14:31:46.050304+05:30",
+  "last_attempt_at": "2026-12-19T13:43:54.113082+05:30",
+  "last_success_at": "2026-12-19T13:43:54.113082+05:30",
   "source_count": 59,
-  "source_success_count": 26,
-  "source_failed_count": 33,
+  "source_success_count": 25,
+  "source_failed_count": 34,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 13,
+    "iti": 12,
     "nursing": 3
   },
   "source_results": [
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -59,7 +59,7 @@
     {
       "source": "C-DAC Current Openings",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "CSIR Recruitment Opportunities",
@@ -109,7 +109,7 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "IBPS",
@@ -198,13 +198,13 @@
     },
     {
       "source": "Odisha OSSSC",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Odisha Public Service Commission",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "PGIMER",
@@ -258,8 +258,8 @@
     },
     {
       "source": "Tamil Nadu Public Service Commission",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Telangana Public Service Commission",
