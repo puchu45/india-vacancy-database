@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-19T13:43:54.113082+05:30",
-  "last_success_at": "2026-12-19T13:43:54.113082+05:30",
+  "last_attempt_at": "2026-12-19T14:19:42.457368+05:30",
+  "last_success_at": "2026-12-19T14:19:42.457368+05:30",
   "source_count": 59,
-  "source_success_count": 25,
-  "source_failed_count": 34,
+  "source_success_count": 24,
+  "source_failed_count": 35,
   "coverage_complete": false,
   "record_counts": {
     "iti": 12,
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -198,8 +198,8 @@
     },
     {
       "source": "Odisha OSSSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "source": "Odisha Public Service Commission",
