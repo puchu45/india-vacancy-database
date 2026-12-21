@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-21T08:49:34+05:30",
+  "updated_at": "2026-12-21T14:48:14.580039+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -85,7 +85,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-20",
+      "extraction_checked_at": "2026-12-21",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true,
@@ -144,7 +144,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-20",
+      "extraction_checked_at": "2026-12-21",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true,
@@ -372,34 +372,6 @@
       "application_note": "Official notice invites applications; exact opening date not stated. Hard copy also required; cover page says 28 January; confirm any conflicting date with institute. One trade only. Not permanent employment."
     },
     {
-      "id": "notice-f9defd4c10747e5420",
-      "target": "iti",
-      "name": "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
-      "post": "ASSISTANT TRAINING OFFICER (STENOGRAPHY- ENGLISH) & JUNIOR TECHNICAL ASSISTANT (TEXTILE DEPARTMENT) (TAMIL NADU EMPLOYMENT TRAINING SUBORDINATE SERVICE & TAMIL NADU GENERAL SUBORDI",
-      "org": "Tamil Nadu Public Service Commission",
-      "state": "Tamil Nadu",
-      "category": "State",
-      "tag": "NOTICE FOUND — VERIFY OPENING",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "seats": null,
-      "ur": null,
-      "fee": null,
-      "pay": null,
-      "age": null,
-      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
-      "medical": "Not verified",
-      "apply_url": null,
-      "notice_url": "https://www.tnpsc.gov.in/english/notification.aspx",
-      "deadline": null,
-      "registration_deadline": null,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "source_url": "https://www.tnpsc.gov.in/",
-      "extraction_status": "needs_post_specific_notice_url",
-      "registration_open_confirmed": false
-    },
-    {
       "name": "IIIT Lucknow Non-Teaching Recruitment — IIITL/NT/2026",
       "org": "Indian Institute of Information Technology Lucknow",
       "state": "Uttar Pradesh",
@@ -454,6 +426,34 @@
       "seats": 1,
       "ur": 1,
       "eligibility": "Engineering diploma or bachelor’s degree, or ITI with two years’ experience; direct recruitment; written and skill tests. Technical duties not necessarily desk-based."
+    },
+    {
+      "id": "notice-f9defd4c10747e5420",
+      "target": "iti",
+      "name": "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
+      "post": "ASSISTANT TRAINING OFFICER (STENOGRAPHY- ENGLISH) & JUNIOR TECHNICAL ASSISTANT (TEXTILE DEPARTMENT) (TAMIL NADU EMPLOYMENT TRAINING SUBORDINATE SERVICE & TAMIL NADU GENERAL SUBORDI",
+      "org": "Tamil Nadu Public Service Commission",
+      "state": "Tamil Nadu",
+      "category": "State",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://www.tnpsc.gov.in/english/notification.aspx",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-18",
+      "source_url": "https://www.tnpsc.gov.in/",
+      "extraction_status": "needs_post_specific_notice_url",
+      "registration_open_confirmed": false
     }
   ]
 }

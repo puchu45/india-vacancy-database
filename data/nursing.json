@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-21T08:15:44+05:30",
+  "updated_at": "2026-12-21T14:48:14.580039+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -125,6 +125,35 @@
       "last_verified_at": "2026-12-21"
     },
     {
+      "category": "State",
+      "verification": "verified",
+      "is_open_confirmed": true,
+      "registration_open_confirmed": true,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "last_verified_at": "2026-12-21",
+      "medical": "Not specified",
+      "fee": null,
+      "id": "nhm-kozhikode-staff-nurse-2026-12-12",
+      "name": "NHM Kozhikode NHM/KKD/124/2026-A2-Part(1)",
+      "post": "Staff Nurse",
+      "org": "NHM Kozhikode",
+      "state": "Kerala",
+      "seats": null,
+      "ur": null,
+      "pay": "₹20,500/month",
+      "age": "Maximum 40 on 01 Dec 2026",
+      "eligibility": "GNM/BSc Nursing, Kerala Nursing and Midwives Council registration, one year experience. WBNC alone insufficient. Domicile and language not specified.",
+      "exp": 1,
+      "registration_deadline": "2026-12-24",
+      "deadline": "2026-12-24",
+      "closing_time": "17:00 IST",
+      "apply_url": "https://docs.google.com/forms/d/1Y7n0ulu7BOamyOA_ffKN_juAt4rLi2bugzF8bDZHjI/edit",
+      "notice_url": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/document-2026-12-12T144814.252.pdf",
+      "source_url": "https://arogyakeralam.gov.in/2020/04/07/kozhikode-2/",
+      "application_note": "Official notice invites applications until deadline; form functionality not tested; district listing has a differing link spelling."
+    },
+    {
       "id": "wbhealth-c72d1ddc0b2e7d39",
       "name": "Staff Nurse - Urban Polyclinic_XVFC_Paschim Medinipur — Staff Nurse - Urban Polyclinic/1920/14.12.2026",
       "post": "Staff Nurse - Urban Polyclinic_XVFC_Paschim Medinipur",
@@ -203,35 +232,6 @@
       "apply_url": "https://recruit.barc.gov.in",
       "notice_url": "https://hwb.gov.in/sites/default/files/2026-12/hwb_advt._hwb-1-2026_04.12.2026_final_uploaded.pdf",
       "source_url": "https://hwb.gov.in/recruitment-advertisement"
-    },
-    {
-      "category": "State",
-      "verification": "verified",
-      "is_open_confirmed": true,
-      "registration_open_confirmed": true,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "last_verified_at": "2026-12-21",
-      "medical": "Not specified",
-      "fee": null,
-      "id": "nhm-kozhikode-staff-nurse-2026-12-12",
-      "name": "NHM Kozhikode NHM/KKD/124/2026-A2-Part(1)",
-      "post": "Staff Nurse",
-      "org": "NHM Kozhikode",
-      "state": "Kerala",
-      "seats": null,
-      "ur": null,
-      "pay": "₹20,500/month",
-      "age": "Maximum 40 on 01 Dec 2026",
-      "eligibility": "GNM/BSc Nursing, Kerala Nursing and Midwives Council registration, one year experience. WBNC alone insufficient. Domicile and language not specified.",
-      "exp": 1,
-      "registration_deadline": "2026-12-24",
-      "deadline": "2026-12-24",
-      "closing_time": "17:00 IST",
-      "apply_url": "https://docs.google.com/forms/d/1Y7n0ulu7BOamyOA_ffKN_juAt4rLi2bugzF8bDZHjI/edit",
-      "notice_url": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/document-2026-12-12T144814.252.pdf",
-      "source_url": "https://arogyakeralam.gov.in/2020/04/07/kozhikode-2/",
-      "application_note": "Official notice invites applications until deadline; form functionality not tested; district listing has a differing link spelling."
     }
   ]
 }

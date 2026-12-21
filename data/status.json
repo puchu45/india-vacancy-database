@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-20T14:25:10.394618+05:30",
-  "last_success_at": "2026-12-20T14:25:10.394618+05:30",
+  "last_attempt_at": "2026-12-21T14:48:14.580039+05:30",
+  "last_success_at": "2026-12-21T14:48:14.580039+05:30",
   "source_count": 59,
-  "source_success_count": 24,
-  "source_failed_count": 35,
+  "source_success_count": 23,
+  "source_failed_count": 36,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 12,
-    "nursing": 3
+    "iti": 14,
+    "nursing": 6
   },
   "source_results": [
     {
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
