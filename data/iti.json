@@ -1,9 +1,58 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-22T08:51:36+05:30",
+  "updated_at": "2026-12-22T14:47:31.194412+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
+    {
+      "id": "iiserkol-2026-12-22-software-engineer",
+      "name": "IISER Kolkata project recruitment",
+      "post": "Software Engineer",
+      "org": "IISER Kolkata",
+      "state": "West Bengal",
+      "category": "Central",
+      "seats": 1,
+      "ur": null,
+      "fee": null,
+      "pay": "₹85,000/month consolidated; initially six months",
+      "age": "Maximum 40 on 22 December 2026; relaxations per rules",
+      "eligibility": "Recognized bachelor’s or master’s engineering/technology degree or equivalent; machine learning or GUI/dashboard experience welcome. B.Tech IT meets degree route.",
+      "medical": "Height, colour vision, domicile and category allocation not specified.",
+      "notification_date": null,
+      "registration_deadline": null,
+      "deadline": "2026-12-22",
+      "closing_time": "09:30 IST (walk-in)",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "apply_url": null,
+      "notice_url": "https://www.iiserkol.ac.in/web/assets/advertisements/1797608466_adv_pbhadury_se_pa_dec_18_2026.pdf",
+      "source_url": "https://www.iiserkol.ac.in/web/advertisements?page=1",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "application_note": "Walk-in only, Lab M254, second floor, Research Complex, IISER Kolkata, 22 December 9:30 AM. No online registration window established; no TA/DA.",
+      "extracted_fields": {
+        "education": {
+          "value": "Walk-in interview for the position of Software Engineer in a project to be undertaken in the Centre for Climate and Environmental Studies at IISER Kolkata.",
+          "evidence": "Walk-in interview for the position of Software Engineer in a project to be undertaken in the Centre for Climate and Environmental Studies at IISER Kolkata.",
+          "line": 1
+        },
+        "salary": {
+          "value": "Salary- Rs 85,000 per month (consolidated) Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for",
+          "evidence": "Salary- Rs 85,000 per month (consolidated) Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for",
+          "line": 8
+        },
+        "age": {
+          "value": "Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for certain reserved categories as per rules of Government of India. Relaxation in age,",
+          "evidence": "Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for certain reserved categories as per rules of Government of India. Relaxation in age,",
+          "line": 9
+        }
+      },
+      "extraction_status": "fields_found",
+      "extraction_checked_at": "2026-12-22",
+      "extraction_document_type": "pdf",
+      "extraction_pages_read": 2,
+      "eligibility_review_required": true
+    },
     {
       "id": "du-rp-327-2026-nd0501",
       "name": "University of Delhi Faculty of Technology — R&P/327/2026",
@@ -57,7 +106,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-21",
+      "extraction_checked_at": "2026-12-22",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true,
@@ -116,7 +165,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-21",
+      "extraction_checked_at": "2026-12-22",
       "extraction_document_type": "pdf",
       "extraction_pages_read": 2,
       "eligibility_review_required": true,
@@ -426,33 +475,6 @@
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
-    },
-    {
-      "id": "iiserkol-2026-12-22-software-engineer",
-      "name": "IISER Kolkata project recruitment",
-      "post": "Software Engineer",
-      "org": "IISER Kolkata",
-      "state": "West Bengal",
-      "category": "Central",
-      "seats": 1,
-      "ur": null,
-      "fee": null,
-      "pay": "₹85,000/month consolidated; initially six months",
-      "age": "Maximum 40 on 22 December 2026; relaxations per rules",
-      "eligibility": "Recognized bachelor’s or master’s engineering/technology degree or equivalent; machine learning or GUI/dashboard experience welcome. B.Tech IT meets degree route.",
-      "medical": "Height, colour vision, domicile and category allocation not specified.",
-      "notification_date": null,
-      "registration_deadline": null,
-      "deadline": "2026-12-22",
-      "closing_time": "09:30 IST (walk-in)",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "apply_url": null,
-      "notice_url": "https://www.iiserkol.ac.in/web/assets/advertisements/1797608466_adv_pbhadury_se_pa_dec_18_2026.pdf",
-      "source_url": "https://www.iiserkol.ac.in/web/advertisements?page=1",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "application_note": "Walk-in only, Lab M254, second floor, Research Complex, IISER Kolkata, 22 December 9:30 AM. No online registration window established; no TA/DA."
     }
   ]
 }
