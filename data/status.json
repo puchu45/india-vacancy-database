@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-22T14:47:31.194412+05:30",
-  "last_success_at": "2026-12-22T14:47:31.194412+05:30",
+  "last_attempt_at": "2026-12-22T15:14:05.484862+05:30",
+  "last_success_at": "2026-12-22T15:14:05.484862+05:30",
   "source_count": 59,
-  "source_success_count": 20,
-  "source_failed_count": 39,
+  "source_success_count": 25,
+  "source_failed_count": 34,
   "coverage_complete": false,
   "record_counts": {
     "iti": 14,
@@ -38,8 +38,8 @@
     },
     {
       "source": "BPSC",
-      "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Bankura",
@@ -48,13 +48,13 @@
     },
     {
       "source": "Bihar BTSC",
-      "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Bihar Public Service Commission Advertisements",
-      "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "C-DAC Current Openings",
@@ -178,8 +178,8 @@
     },
     {
       "source": "Meghalaya Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Mizoram Public Service Commission",
@@ -198,8 +198,8 @@
     },
     {
       "source": "Odisha OSSSC",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Odisha Public Service Commission",
