@@ -1,6 +1,11 @@
 {
-  "checked_at": "2026-12-22T15:15:05.652809+05:30",
+  "checked_at": "2026-12-23T14:27:16.287589+05:30",
   "outcomes": [
+    {
+      "target": "iti",
+      "id": "notice-37608974beeacbec43",
+      "outcome": "needs_post_specific_notice_url"
+    },
     {
       "target": "iti",
       "id": "notice-f9defd4c10747e5420",
@@ -8,36 +13,22 @@
     },
     {
       "target": "iti",
-      "id": "du-rp-327-2026-nd0401",
+      "id": "notice-06f6f77a66cc1f6633",
       "outcome": "fields_found",
       "fields": [
         "education",
-        "salary",
         "seats",
-        "ur_seats",
+        "age",
         "deadline_candidate"
       ]
     },
     {
       "target": "iti",
-      "id": "du-rp-327-2026-nd0501",
+      "id": "notice-618836812cc4061638",
       "outcome": "fields_found",
       "fields": [
         "education",
-        "salary",
-        "seats",
-        "ur_seats",
-        "deadline_candidate"
-      ]
-    },
-    {
-      "target": "iti",
-      "id": "iiserkol-2026-12-22-software-engineer",
-      "outcome": "fields_found",
-      "fields": [
-        "education",
-        "salary",
-        "age"
+        "seats"
       ]
     }
   ],

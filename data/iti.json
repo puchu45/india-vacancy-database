@@ -1,176 +1,9 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-22T15:14:05.484862+05:30",
+  "updated_at": "2026-12-23T14:26:12.076838+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
-    {
-      "id": "iiserkol-2026-12-22-software-engineer",
-      "name": "IISER Kolkata project recruitment",
-      "post": "Software Engineer",
-      "org": "IISER Kolkata",
-      "state": "West Bengal",
-      "category": "Central",
-      "seats": 1,
-      "ur": null,
-      "fee": null,
-      "pay": "₹85,000/month consolidated; initially six months",
-      "age": "Maximum 40 on 22 December 2026; relaxations per rules",
-      "eligibility": "Recognized bachelor’s or master’s engineering/technology degree or equivalent; machine learning or GUI/dashboard experience welcome. B.Tech IT meets degree route.",
-      "medical": "Height, colour vision, domicile and category allocation not specified.",
-      "notification_date": null,
-      "registration_deadline": null,
-      "deadline": "2026-12-22",
-      "closing_time": "09:30 IST (walk-in)",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "apply_url": null,
-      "notice_url": "https://www.iiserkol.ac.in/web/assets/advertisements/1797608466_adv_pbhadury_se_pa_dec_18_2026.pdf",
-      "source_url": "https://www.iiserkol.ac.in/web/advertisements?page=1",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "application_note": "Walk-in only, Lab M254, second floor, Research Complex, IISER Kolkata, 22 December 9:30 AM. No online registration window established; no TA/DA.",
-      "extracted_fields": {
-        "education": {
-          "value": "Walk-in interview for the position of Software Engineer in a project to be undertaken in the Centre for Climate and Environmental Studies at IISER Kolkata.",
-          "evidence": "Walk-in interview for the position of Software Engineer in a project to be undertaken in the Centre for Climate and Environmental Studies at IISER Kolkata.",
-          "line": 1
-        },
-        "salary": {
-          "value": "Salary- Rs 85,000 per month (consolidated) Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for",
-          "evidence": "Salary- Rs 85,000 per month (consolidated) Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for",
-          "line": 8
-        },
-        "age": {
-          "value": "Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for certain reserved categories as per rules of Government of India. Relaxation in age,",
-          "evidence": "Age Limit- Must not be over 40 years as on 22nd December, 2026 which can be relaxed for certain reserved categories as per rules of Government of India. Relaxation in age,",
-          "line": 9
-        }
-      },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-22",
-      "extraction_document_type": "pdf",
-      "extraction_pages_read": 2,
-      "eligibility_review_required": true
-    },
-    {
-      "id": "du-rp-327-2026-nd0501",
-      "name": "University of Delhi Faculty of Technology — R&P/327/2026",
-      "post": "Technical Assistant — Computer Engineering",
-      "org": "University of Delhi",
-      "state": "Delhi",
-      "category": "Central",
-      "seats": 1,
-      "ur": 1,
-      "fee": null,
-      "pay": "Pay Level 5",
-      "age": null,
-      "eligibility": "Post-specific degree, experience, domicile and category conditions not retrieved; B.Tech IT acceptance unconfirmed.",
-      "medical": "Height and colour vision requirements not verified.",
-      "notification_date": "2026-12-01",
-      "registration_deadline": "2026-12-22",
-      "deadline": "2026-12-22",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "apply_url": null,
-      "notice_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "source_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "application_note": "Advertised deadline is 22 December or two weeks after Employment News publication, whichever is later. Actual registration start and direct application link not verified.",
-      "extracted_fields": {
-        "education": {
-          "value": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
-          "evidence": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
-          "line": 52
-        },
-        "salary": {
-          "value": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
-          "evidence": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
-          "line": 12
-        },
-        "seats": {
-          "value": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
-          "evidence": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
-          "line": 5
-        },
-        "ur_seats": {
-          "value": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
-          "evidence": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
-          "line": 14
-        },
-        "deadline_candidate": {
-          "value": "2026-12-22",
-          "evidence": "Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or within two weeks from the date of publication of the advertisement in the Employment News, whichever is later. Vacancies for Faculty of Technology (FOT):",
-          "line": 6
-        }
-      },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-22",
-      "extraction_document_type": "pdf",
-      "extraction_pages_read": 2,
-      "eligibility_review_required": true,
-      "extraction_error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "id": "du-rp-327-2026-nd0401",
-      "name": "University of Delhi Faculty of Technology — R&P/327/2026",
-      "post": "Laboratory Assistant — Computer Engineering",
-      "org": "University of Delhi",
-      "state": "Delhi",
-      "category": "Central",
-      "seats": 2,
-      "ur": 1,
-      "fee": null,
-      "pay": "Pay Level 4",
-      "age": null,
-      "eligibility": "Post-specific degree, experience, domicile and category conditions not retrieved; B.Tech IT acceptance unconfirmed.",
-      "medical": "Height and colour vision requirements not verified.",
-      "notification_date": "2026-12-01",
-      "registration_deadline": "2026-12-22",
-      "deadline": "2026-12-22",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "apply_url": null,
-      "notice_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "source_url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "application_note": "Advertised deadline is 22 December or two weeks after Employment News publication, whichever is later. Actual registration start and direct application link not verified.",
-      "extracted_fields": {
-        "education": {
-          "value": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
-          "evidence": "(indicated in column 11) are to be filled by PwBD candidate of respective category. (iii) In case the vacancy of PwBD category remains unfilled, for whatsoever reason may be, then one",
-          "line": 52
-        },
-        "salary": {
-          "value": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
-          "evidence": "SI. Post Code Posts Pay Level as VACANCY No. per VII CPC VR HR",
-          "line": 12
-        },
-        "seats": {
-          "value": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
-          "evidence": "posts of Senior Technical Assistant, Technical Assistant, Laboratory Assistant and Laboratory Attendant in the Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or",
-          "line": 5
-        },
-        "ur_seats": {
-          "value": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
-          "evidence": "UR SC ST OBC EWS Total PwBD 1 2 3 4 5 6 7 8 9 10 11",
-          "line": 14
-        },
-        "deadline_candidate": {
-          "value": "2026-12-22",
-          "evidence": "Faculty of Technology (FOT) of the University of Delhi . The last date for receipt of the application s is 22.12.2026 or within two weeks from the date of publication of the advertisement in the Employment News, whichever is later. Vacancies for Faculty of Technology (FOT):",
-          "line": 6
-        }
-      },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-22",
-      "extraction_document_type": "pdf",
-      "extraction_pages_read": 2,
-      "eligibility_review_required": true,
-      "extraction_error": "The read operation timed out"
-    },
     {
       "id": "csir-npl-rectt-05-2026-mts",
       "name": "CSIR NPL Recruitment — Rectt./05/2026",
@@ -475,6 +308,129 @@
       "source_url": "https://www.tnpsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
+    },
+    {
+      "id": "notice-618836812cc4061638",
+      "target": "iti",
+      "name": "assignment Results View examination results chevron_right",
+      "post": "Post Graduate Teacher (Economics) (Advt. No. 25 of 2023-24) – Revised Result & Recommendation for Appointment",
+      "org": "Odisha Public Service Commission",
+      "state": "Odisha",
+      "category": "State",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://www.opsc.gov.in/results",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "source_url": "https://www.opsc.gov.in/",
+      "extracted_fields": {
+        "education": {
+          "value": "Recommendation Notice – Recruitment to the posts of Lecture in Computer Science & Engineering under OTE & TS cadre (Advt. No. 01 of 2023-24) March 20, 2025",
+          "evidence": "Recommendation Notice – Recruitment to the posts of Lecture in Computer Science & Engineering under OTE & TS cadre (Advt. No. 01 of 2023-24) March 20, 2025",
+          "line": 936
+        },
+        "seats": {
+          "value": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
+          "evidence": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
+          "line": 866
+        }
+      },
+      "extraction_status": "fields_found",
+      "extraction_checked_at": "2026-12-23",
+      "extraction_document_type": "html",
+      "extraction_pages_read": 1,
+      "eligibility_review_required": true
+    },
+    {
+      "id": "notice-06f6f77a66cc1f6633",
+      "target": "iti",
+      "name": "campaign Advertisement Check Advertisement chevron_right",
+      "post": "Corrigendum to Advertisement for Recruitment to the Posts of Post Graduate Teacher (Advt. No. 25 of 2023-24)",
+      "org": "Odisha Public Service Commission",
+      "state": "Odisha",
+      "category": "State",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://www.opsc.gov.in/advertisement",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "source_url": "https://www.opsc.gov.in/",
+      "extracted_fields": {
+        "education": {
+          "value": "Odisha Civil Service Examination-2025 (Advt. No. 05 of 2025-26) – Notice for Subject Codes to be Mentioned in the Main Written Examination October 13, 2026",
+          "evidence": "Odisha Civil Service Examination-2025 (Advt. No. 05 of 2025-26) – Notice for Subject Codes to be Mentioned in the Main Written Examination October 13, 2026",
+          "line": 145
+        },
+        "seats": {
+          "value": "Assistant Agriculture Engineer (Advt. No. 08 of 2026-27) – Corrigendum Notice to Advertisement for Recruitment to the Posts October 5, 2026",
+          "evidence": "Assistant Agriculture Engineer (Advt. No. 08 of 2026-27) – Corrigendum Notice to Advertisement for Recruitment to the Posts October 5, 2026",
+          "line": 164
+        },
+        "age": {
+          "value": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
+          "evidence": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
+          "line": 713
+        },
+        "deadline_candidate": {
+          "value": "2026-03-12",
+          "evidence": "3rd Addendum to Advertisement for Recruitment to the Posts of Odisha Civil Services, 2025 (Advt. No. 05 of 2025-26) – Last Date for Registration, Payment of Examination Fees & Submission of Application is 12.03.2026 till 05.00PM March 5, 2026 download",
+          "line": 352
+        }
+      },
+      "extraction_status": "fields_found",
+      "extraction_checked_at": "2026-12-23",
+      "extraction_document_type": "html",
+      "extraction_pages_read": 1,
+      "eligibility_review_required": true
+    },
+    {
+      "id": "notice-37608974beeacbec43",
+      "target": "iti",
+      "name": "notifications_active Notifications",
+      "post": "Post Graduate Teacher (Odia) (Advt. No. 25 of 2023-24) – Final Result & Recommendation for Appointment",
+      "org": "Odisha Public Service Commission",
+      "state": "Odisha",
+      "category": "State",
+      "tag": "NOTICE FOUND — VERIFY OPENING",
+      "verification": "needs_review",
+      "is_open_confirmed": false,
+      "seats": null,
+      "ur": null,
+      "fee": null,
+      "pay": null,
+      "age": null,
+      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
+      "medical": "Not verified",
+      "apply_url": null,
+      "notice_url": "https://www.opsc.gov.in/notifications",
+      "deadline": null,
+      "registration_deadline": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "source_url": "https://www.opsc.gov.in/",
+      "extraction_status": "needs_post_specific_notice_url"
     }
   ]
 }

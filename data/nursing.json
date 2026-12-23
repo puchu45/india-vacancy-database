@@ -1,129 +1,9 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-22T15:14:05.484862+05:30",
+  "updated_at": "2026-12-23T14:26:12.076838+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
-    {
-      "id": "purulia-cha-nuhm-2026-12-08",
-      "name": "DH&FWS Purulia NHM 2026",
-      "post": "Community Health Assistant Urban NUHM",
-      "org": "DH&FWS Purulia",
-      "state": "West Bengal",
-      "category": "State",
-      "verification": "verified",
-      "is_open_confirmed": true,
-      "registration_open_confirmed": true,
-      "seats": 2,
-      "ur": 1,
-      "fee": null,
-      "pay": "₹13,000/month",
-      "age": "21–40 on 01 Apr 2026",
-      "eligibility": "GNM/ANM from INC-recognised institution, WBNC registration, Bengali proficiency and permanent Purulia district residence mandatory. SC 1, UR 1. Experience not mandatory. Fee unknown.",
-      "medical": "Not verified",
-      "exp": 0,
-      "deadline": "2026-12-23",
-      "registration_deadline": "2026-12-22",
-      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment-04_-03-12-2026.pdf",
-      "source_url": "https://hr.wbhealth.gov.in/ApplicantLogin/Index.aspx",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-22",
-      "extraction_status": "fields_found",
-      "extraction_error": "<urlopen error timed out>",
-      "extraction_checked_at": "2026-12-16",
-      "extracted_fields": {
-        "education": {
-          "value": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
-          "evidence": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
-          "line": 9
-        },
-        "salary": {
-          "value": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
-          "evidence": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
-          "line": 19
-        },
-        "seats": {
-          "value": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
-          "evidence": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
-          "line": 8
-        },
-        "ur_seats": {
-          "value": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
-          "evidence": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
-          "line": 53
-        },
-        "age": {
-          "value": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
-          "evidence": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
-          "line": 36
-        }
-      },
-      "extraction_document_type": "pdf",
-      "extraction_pages_read": 4,
-      "eligibility_review_required": false,
-      "last_verified_at": "2026-12-22"
-    },
-    {
-      "id": "wbhealth-d9997d776e1368d4",
-      "name": "Staff Nurse XV-FC 2026 — XV Finance Commission Health Grant_PURULIA",
-      "post": "Staff Nurse XV-FC 2026",
-      "org": "West Bengal Health — XV Finance Commission Health Grant_PURULIA",
-      "state": "West Bengal",
-      "category": "State",
-      "verification": "verified",
-      "is_open_confirmed": true,
-      "registration_open_confirmed": true,
-      "seats": 1,
-      "ur": 0,
-      "fee": null,
-      "pay": "₹25,000/month",
-      "age": "Maximum 40 on 01 Apr 2026",
-      "eligibility": "GNM/BSc Nursing, WBNC registration, permanent West Bengal residence and local language proficiency. Hospital experience desirable, not mandatory. EWS-only seat; no UR seats. Fee unknown.",
-      "medical": "Not verified",
-      "apply_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "notice_url": "https://hr.wbhealth.gov.in/Files/Recruitment-04_-03-12-2026.pdf",
-      "registration_deadline": "2026-12-22",
-      "deadline": "2026-12-23",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-22",
-      "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
-      "extraction_status": "fields_found",
-      "extracted_fields": {
-        "education": {
-          "value": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
-          "evidence": "FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted online only through the website y1ry.rr bhealth.l in (under Quick lin-ks - Career, Education & Recruitrnent * Online",
-          "line": 9
-        },
-        "salary": {
-          "value": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
-          "evidence": "sl. ofthc No. of Eligibility Remuneration Mode ofSelection: No. Posts posts / Month",
-          "line": 19
-        },
-        "seats": {
-          "value": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
-          "evidence": "Online applications are invited fiom eligible candidates for various contractual posts under the National Health Mission, XV- FC HG and National AYUSH Mission for the District Health & Family welfare Samity, Purulia. Applications must be submitted",
-          "line": 8
-        },
-        "ur_seats": {
-          "value": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
-          "evidence": "uR-r) Council. Agc Limit: Maximum age limits up to 40 Interview 15 marks",
-          "line": 53
-        },
-        "age": {
-          "value": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
-          "evidence": "Agc Limits: Maximum age limit40yearsas on dare 01.04.2026.",
-          "line": 36
-        }
-      },
-      "extraction_checked_at": "2026-12-16",
-      "extraction_document_type": "pdf",
-      "extraction_pages_read": 4,
-      "eligibility_review_required": false,
-      "extraction_error": "<urlopen error timed out>",
-      "exp": 0,
-      "last_verified_at": "2026-12-22"
-    },
     {
       "category": "State",
       "verification": "verified",
@@ -175,7 +55,7 @@
       "registration_deadline": "2026-12-30",
       "deadline": "2026-12-31",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "exp": 0,
       "last_verified_at": "2026-12-22"
