@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-24T14:33:16.208219+05:30",
-  "last_success_at": "2026-12-24T14:33:16.208219+05:30",
+  "last_attempt_at": "2026-12-24T15:12:02.251913+05:30",
+  "last_success_at": "2026-12-24T15:12:02.251913+05:30",
   "source_count": 59,
-  "source_success_count": 25,
-  "source_failed_count": 34,
+  "source_success_count": 26,
+  "source_failed_count": 33,
   "coverage_complete": false,
   "record_counts": {
     "iti": 14,
@@ -198,8 +198,8 @@
     },
     {
       "source": "Odisha OSSSC",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Odisha Public Service Commission",

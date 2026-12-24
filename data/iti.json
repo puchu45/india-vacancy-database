@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-24T14:33:16.208219+05:30",
+  "updated_at": "2026-12-24T15:12:02.251913+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -351,7 +351,8 @@
       "extraction_checked_at": "2026-12-24",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-06f6f77a66cc1f6633",
@@ -404,7 +405,8 @@
       "extraction_checked_at": "2026-12-24",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-37608974beeacbec43",
@@ -431,7 +433,8 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-24",
       "source_url": "https://www.opsc.gov.in/",
-      "extraction_status": "needs_post_specific_notice_url"
+      "extraction_status": "needs_post_specific_notice_url",
+      "registration_open_confirmed": false
     }
   ]
 }
