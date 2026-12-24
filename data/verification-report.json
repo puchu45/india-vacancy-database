@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-23T14:57:04.627711+05:30",
+  "checked_at": "2026-12-24T14:34:27.126819+05:30",
   "outcomes": [
     {
       "target": "iti",
-      "id": "notice-f9defd4c10747e5420",
+      "id": "notice-37608974beeacbec43",
       "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "iti",
-      "id": "notice-37608974beeacbec43",
+      "id": "notice-f9defd4c10747e5420",
       "outcome": "needs_post_specific_notice_url"
     },
     {
@@ -29,6 +29,74 @@
       "fields": [
         "education",
         "seats"
+      ]
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN-N_1959637",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "cooch-nuhm-2026-11-26",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "nursing",
+      "id": "wbhealth-e80fe019c9f521de",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN_1960724",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN-N_1959643",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-hmnh-staff-nurse",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN_1958460",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN-N_1959645",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN_1961435",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-healthworld-critical-care",
+      "outcome": "fields_found",
+      "fields": [
+        "education"
+      ]
+    },
+    {
+      "target": "nursing",
+      "id": "private-spectra-eye-nurse",
+      "outcome": "fields_found",
+      "fields": [
+        "education",
+        "salary"
       ]
     }
   ],
