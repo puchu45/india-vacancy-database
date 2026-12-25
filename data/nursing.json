@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-25T14:46:24.818740+05:30",
+  "updated_at": "2026-12-25T15:14:06.590789+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -469,7 +469,7 @@
           "line": 88
         }
       },
-      "extraction_status": "fetch_failed",
+      "extraction_status": "fields_found",
       "extraction_checked_at": "2026-12-25",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
@@ -538,7 +538,7 @@
           "line": 69
         }
       },
-      "extraction_status": "fetch_failed",
+      "extraction_status": "fields_found",
       "extraction_checked_at": "2026-12-25",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
