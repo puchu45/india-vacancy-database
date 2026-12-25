@@ -1,42 +1,9 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-24T15:12:02.251913+05:30",
+  "updated_at": "2026-12-25T14:46:24.818740+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
-    {
-      "category": "State",
-      "verification": "verified",
-      "is_open_confirmed": true,
-      "registration_open_confirmed": true,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "last_verified_at": "2026-12-22",
-      "medical": "Not specified",
-      "fee": null,
-      "id": "nhm-kozhikode-staff-nurse-2026-12-12",
-      "name": "NHM Kozhikode NHM/KKD/124/2026-A2-Part(1)",
-      "post": "Staff Nurse",
-      "org": "NHM Kozhikode",
-      "state": "Kerala",
-      "seats": null,
-      "ur": null,
-      "pay": "₹20,500/month",
-      "age": "Maximum 40 on 01 Dec 2026",
-      "eligibility": "GNM/BSc Nursing, Kerala Nursing and Midwives Council registration, one year experience. WBNC alone insufficient. Domicile and language not specified. Use the 12 Dec Staff Nurse link on the NHM district page. Form access unverified.",
-      "exp": 1,
-      "registration_deadline": "2026-12-24",
-      "deadline": "2026-12-24",
-      "closing_time": "17:00 IST",
-      "apply_url": "https://arogyakeralam.gov.in/2020/04/07/kozhikode-2/",
-      "notice_url": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/document-2026-12-12T144814.252.pdf",
-      "source_url": "https://arogyakeralam.gov.in/2020/04/07/kozhikode-2/",
-      "application_note": "Official notice invites applications until deadline; form functionality not tested; district listing has a differing link spelling.",
-      "sector": "Government",
-      "gnm_accepted": true,
-      "experience_status": "experienced",
-      "close_at": "2026-12-24T17:00:00+05:30"
-    },
     {
       "id": "private-APG_SN_1958460",
       "name": "Apollo Multispeciality Hospitals, Kolkata Staff Nurse · Renal Transplant ICU",
@@ -63,7 +30,7 @@
       "source_url": "https://careers-myhr-apollo.peoplestrong.com/job/detail/APG_SN_1958460",
       "extraction_status": "fetch_failed",
       "extraction_error": "HTTP Error 403: Forbidden",
-      "extraction_checked_at": "2026-12-24"
+      "extraction_checked_at": "2026-12-25"
     },
     {
       "id": "private-APG_SN_1960724",
@@ -91,7 +58,7 @@
       "source_url": "https://careers-myhr-apollo.peoplestrong.com/job/detail/APG_SN_1960724",
       "extraction_status": "fetch_failed",
       "extraction_error": "HTTP Error 403: Forbidden",
-      "extraction_checked_at": "2026-12-24"
+      "extraction_checked_at": "2026-12-25"
     },
     {
       "id": "private-APG_SN-N_1959643",
@@ -119,7 +86,7 @@
       "source_url": "https://careers-myhr-apollo.peoplestrong.com/job/detail/APG_SN-N_1959643",
       "extraction_status": "fetch_failed",
       "extraction_error": "HTTP Error 403: Forbidden",
-      "extraction_checked_at": "2026-12-24"
+      "extraction_checked_at": "2026-12-25"
     },
     {
       "id": "private-APG_SN-N_1959645",
@@ -147,7 +114,7 @@
       "source_url": "https://careers-myhr-apollo.peoplestrong.com/job/detail/APG_SN-N_1959645",
       "extraction_status": "fetch_failed",
       "extraction_error": "HTTP Error 403: Forbidden",
-      "extraction_checked_at": "2026-12-24"
+      "extraction_checked_at": "2026-12-25"
     },
     {
       "id": "wbhealth-c72d1ddc0b2e7d39",
@@ -171,7 +138,7 @@
       "registration_deadline": "2026-12-30",
       "deadline": "2026-12-31",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "exp": 0,
       "last_verified_at": "2026-12-22",
@@ -205,7 +172,7 @@
       "source_url": "https://careers-myhr-apollo.peoplestrong.com/job/detail/APG_SN-N_1959637",
       "extraction_status": "fetch_failed",
       "extraction_error": "HTTP Error 403: Forbidden",
-      "extraction_checked_at": "2026-12-24"
+      "extraction_checked_at": "2026-12-25"
     },
     {
       "category": "State",
@@ -289,7 +256,7 @@
       "registration_deadline": "2027-01-14",
       "deadline": "2027-01-14",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "needs_post_specific_notice_url"
     },
@@ -315,7 +282,7 @@
       "registration_deadline": "2027-01-14",
       "deadline": "2027-01-14",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "source_url": "https://hr.wbhealth.gov.in/Index.aspx",
       "extraction_status": "needs_post_specific_notice_url"
     },
@@ -469,7 +436,7 @@
       "source_url": "https://careers-myhr-apollo.peoplestrong.com/job/detail/APG_SN_1961435",
       "extraction_status": "fetch_failed",
       "extraction_error": "HTTP Error 403: Forbidden",
-      "extraction_checked_at": "2026-12-24"
+      "extraction_checked_at": "2026-12-25"
     },
     {
       "id": "private-healthworld-critical-care",
@@ -502,11 +469,12 @@
           "line": 88
         }
       },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-24",
+      "extraction_status": "fetch_failed",
+      "extraction_checked_at": "2026-12-25",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "extraction_error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "private-hmnh-staff-nurse",
@@ -570,11 +538,12 @@
           "line": 69
         }
       },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-24",
+      "extraction_status": "fetch_failed",
+      "extraction_checked_at": "2026-12-25",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "extraction_error": "<urlopen error timed out>"
     }
   ]
 }

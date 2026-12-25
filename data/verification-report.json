@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T15:13:08.824207+05:30",
+  "checked_at": "2026-12-25T14:47:59.561440+05:30",
   "outcomes": [
     {
       "target": "iti",
@@ -33,7 +33,7 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN_1958460",
+      "id": "private-APG_SN-N_1959637",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -55,7 +55,7 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN_1961435",
+      "id": "private-APG_SN-N_1959645",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -66,13 +66,13 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN-N_1959637",
+      "id": "private-APG_SN_1961435",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN-N_1959645",
+      "id": "private-APG_SN_1958460",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -84,20 +84,15 @@
     },
     {
       "target": "nursing",
-      "id": "private-healthworld-critical-care",
-      "outcome": "fields_found",
-      "fields": [
-        "education"
-      ]
+      "id": "private-spectra-eye-nurse",
+      "outcome": "fetch_failed",
+      "error": "<urlopen error timed out>"
     },
     {
       "target": "nursing",
-      "id": "private-spectra-eye-nurse",
-      "outcome": "fields_found",
-      "fields": [
-        "education",
-        "salary"
-      ]
+      "id": "private-healthworld-critical-care",
+      "outcome": "fetch_failed",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     }
   ],
   "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."

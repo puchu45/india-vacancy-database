@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-24T15:12:02.251913+05:30",
-  "last_success_at": "2026-12-24T15:12:02.251913+05:30",
+  "last_attempt_at": "2026-12-25T14:46:24.818740+05:30",
+  "last_success_at": "2026-12-25T14:46:24.818740+05:30",
   "source_count": 59,
-  "source_success_count": 26,
-  "source_failed_count": 33,
+  "source_success_count": 27,
+  "source_failed_count": 32,
   "coverage_complete": false,
   "record_counts": {
     "iti": 14,
-    "nursing": 19
+    "nursing": 18
   },
   "source_results": [
     {
@@ -123,8 +123,8 @@
     },
     {
       "source": "ICAR Recruitment",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'icar.gov.in'. (_"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "ISRO Current Opportunities",
@@ -154,7 +154,7 @@
     {
       "source": "Karnataka Public Service Commission",
       "ok": false,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     },
     {
       "source": "Kerala PSC",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-24T15:12:02.251913+05:30",
+  "updated_at": "2026-12-25T14:46:24.818740+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -333,7 +333,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
@@ -348,7 +348,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-24",
+      "extraction_checked_at": "2026-12-25",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -377,7 +377,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
@@ -388,21 +388,21 @@
         "seats": {
           "value": "Assistant Agriculture Engineer (Advt. No. 08 of 2026-27) – Corrigendum Notice to Advertisement for Recruitment to the Posts October 5, 2026",
           "evidence": "Assistant Agriculture Engineer (Advt. No. 08 of 2026-27) – Corrigendum Notice to Advertisement for Recruitment to the Posts October 5, 2026",
-          "line": 200
+          "line": 206
         },
         "age": {
           "value": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
           "evidence": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
-          "line": 813
+          "line": 819
         },
         "deadline_candidate": {
           "value": "2026-03-12",
           "evidence": "3rd Addendum to Advertisement for Recruitment to the Posts of Odisha Civil Services, 2025 (Advt. No. 05 of 2025-26) – Last Date for Registration, Payment of Examination Fees & Submission of Application is 12.03.2026 till 05.00PM March 5, 2026 download",
-          "line": 452
+          "line": 458
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-24",
+      "extraction_checked_at": "2026-12-25",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -431,7 +431,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "source_url": "https://www.opsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
