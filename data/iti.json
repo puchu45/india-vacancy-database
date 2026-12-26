@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-25T15:14:06.590789+05:30",
+  "updated_at": "2026-12-26T14:21:46.806516+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -333,7 +333,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
@@ -348,7 +348,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-25",
+      "extraction_checked_at": "2026-12-26",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -377,7 +377,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
@@ -402,7 +402,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-25",
+      "extraction_checked_at": "2026-12-26",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -431,7 +431,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "source_url": "https://www.opsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
