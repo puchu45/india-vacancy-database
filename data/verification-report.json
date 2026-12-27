@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-27T14:36:07.135938+05:30",
+  "checked_at": "2026-12-27T15:14:02.661662+05:30",
   "outcomes": [
+    {
+      "target": "iti",
+      "id": "notice-37608974beeacbec43",
+      "outcome": "needs_post_specific_notice_url"
+    },
     {
       "target": "iti",
       "id": "nabard-grade-a-rdbs-2026-12",
       "outcome": "no_official_notice_url"
-    },
-    {
-      "target": "iti",
-      "id": "notice-f9defd4c10747e5420",
-      "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "iti",
@@ -18,7 +18,7 @@
     },
     {
       "target": "iti",
-      "id": "notice-37608974beeacbec43",
+      "id": "notice-f9defd4c10747e5420",
       "outcome": "needs_post_specific_notice_url"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN_1958460",
+      "id": "private-APG_SN-N_1959637",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -59,30 +59,7 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN_1960724",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "target": "nursing",
-      "id": "private-APG_SN-N_1959637",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "target": "nursing",
-      "id": "private-hmnh-staff-nurse",
-      "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "nursing",
       "id": "private-APG_SN-N_1959643",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "target": "nursing",
-      "id": "private-APG_SN-N_1959645",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -94,20 +71,38 @@
     },
     {
       "target": "nursing",
-      "id": "private-healthworld-critical-care",
-      "outcome": "fields_found",
-      "fields": [
-        "education"
-      ]
+      "id": "private-hmnh-staff-nurse",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN_1958460",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN_1960724",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN-N_1959645",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "target": "nursing",
       "id": "private-spectra-eye-nurse",
-      "outcome": "fields_found",
-      "fields": [
-        "education",
-        "salary"
-      ]
+      "outcome": "fetch_failed",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "target": "nursing",
+      "id": "private-healthworld-critical-care",
+      "outcome": "fetch_failed",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     }
   ],
   "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."

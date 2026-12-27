@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-27T14:34:50.421955+05:30",
-  "last_success_at": "2026-12-27T14:34:50.421955+05:30",
+  "last_attempt_at": "2026-12-27T15:12:23.469077+05:30",
+  "last_success_at": "2026-12-27T15:12:23.469077+05:30",
   "source_count": 59,
-  "source_success_count": 27,
-  "source_failed_count": 32,
+  "source_success_count": 25,
+  "source_failed_count": 34,
   "coverage_complete": false,
   "record_counts": {
     "iti": 15,
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -198,8 +198,8 @@
     },
     {
       "source": "Odisha OSSSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "source": "Odisha Public Service Commission",
