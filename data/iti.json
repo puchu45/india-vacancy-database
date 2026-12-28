@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-27T15:12:23.469077+05:30",
+  "updated_at": "2026-12-28T15:31:38.586803+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -358,7 +358,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
@@ -373,7 +373,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-27",
+      "extraction_checked_at": "2026-12-28",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -402,7 +402,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
@@ -418,7 +418,7 @@
         "age": {
           "value": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
           "evidence": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
-          "line": 819
+          "line": 831
         },
         "deadline_candidate": {
           "value": "2026-03-12",
@@ -427,7 +427,7 @@
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-27",
+      "extraction_checked_at": "2026-12-28",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -456,7 +456,7 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "source_url": "https://www.opsc.gov.in/",
       "extraction_status": "needs_post_specific_notice_url",
       "registration_open_confirmed": false
