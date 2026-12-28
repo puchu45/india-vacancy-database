@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-28T15:31:38.586803+05:30",
-  "last_success_at": "2026-12-28T15:31:38.586803+05:30",
+  "last_attempt_at": "2026-12-28T16:11:16.548298+05:30",
+  "last_success_at": "2026-12-28T16:11:16.548298+05:30",
   "source_count": 59,
   "source_success_count": 27,
   "source_failed_count": 32,
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
