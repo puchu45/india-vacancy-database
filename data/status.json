@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-28T16:11:16.548298+05:30",
-  "last_success_at": "2026-12-28T16:11:16.548298+05:30",
+  "last_attempt_at": "2026-12-29T15:17:57.218752+05:30",
+  "last_success_at": "2026-12-29T15:17:57.218752+05:30",
   "source_count": 59,
   "source_success_count": 27,
   "source_failed_count": 32,
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -133,8 +133,8 @@
     },
     {
       "source": "JIPMER",
-      "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Jalpaiguri",
