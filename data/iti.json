@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-29T15:17:57.218752+05:30",
+  "updated_at": "2026-12-29T15:48:27.942070+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -369,7 +369,7 @@
         "seats": {
           "value": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
           "evidence": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
-          "line": 963
+          "line": 985
         }
       },
       "extraction_status": "fields_found",
