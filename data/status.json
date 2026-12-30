@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-29T15:48:27.942070+05:30",
-  "last_success_at": "2026-12-29T15:48:27.942070+05:30",
+  "last_attempt_at": "2026-12-30T15:09:16.105244+05:30",
+  "last_success_at": "2026-12-30T15:09:16.105244+05:30",
   "source_count": 59,
-  "source_success_count": 27,
-  "source_failed_count": 32,
+  "source_success_count": 28,
+  "source_failed_count": 31,
   "coverage_complete": false,
   "record_counts": {
     "iti": 15,
-    "nursing": 18
+    "nursing": 17
   },
   "source_results": [
     {
@@ -109,7 +109,7 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "IBPS",
@@ -193,8 +193,8 @@
     },
     {
       "source": "Nagaland Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Odisha OSSSC",
@@ -204,7 +204,7 @@
     {
       "source": "Odisha Public Service Commission",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "PGIMER",

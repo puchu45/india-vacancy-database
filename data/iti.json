@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-29T15:48:27.942070+05:30",
+  "updated_at": "2026-12-30T15:09:16.105244+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -358,22 +358,22 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
           "value": "Assistant Professor (Stage-I) (Computer Science) (Advt. No. 27 of 2023-24) – Recommendation Notice November 12, 2026",
           "evidence": "Assistant Professor (Stage-I) (Computer Science) (Advt. No. 27 of 2023-24) – Recommendation Notice November 12, 2026",
-          "line": 41
+          "line": 47
         },
         "seats": {
           "value": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
           "evidence": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
-          "line": 985
+          "line": 1001
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-29",
+      "extraction_checked_at": "2026-12-30",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -402,32 +402,32 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
-          "value": "View Your Marks Link shall be available till 14.01.2027 December 14, 2026",
-          "evidence": "View Your Marks Link shall be available till 14.01.2027 December 14, 2026",
-          "line": 49
+          "value": "The Online Application form shall be modified according to the corrigendum by 28.02.2024. The concerned candidates may apply afterwards. February 26, 2024",
+          "evidence": "The Online Application form shall be modified according to the corrigendum by 28.02.2024. The concerned candidates may apply afterwards. February 26, 2024",
+          "line": 318
         },
         "seats": {
-          "value": "Assistant Agriculture Engineer (Advt. No. 08 of 2026-27) – Corrigendum Notice to Advertisement for Recruitment to the Posts October 5, 2026",
-          "evidence": "Assistant Agriculture Engineer (Advt. No. 08 of 2026-27) – Corrigendum Notice to Advertisement for Recruitment to the Posts October 5, 2026",
-          "line": 206
+          "value": "Language Officer (Advt. No. 03 of 2026-27) – Corrigendum notice to Advertisement for Recruitment to the Posts November 21, 2026",
+          "evidence": "Language Officer (Advt. No. 03 of 2026-27) – Corrigendum notice to Advertisement for Recruitment to the Posts November 21, 2026",
+          "line": 30
         },
         "age": {
           "value": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
           "evidence": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
-          "line": 831
+          "line": 663
         },
         "deadline_candidate": {
           "value": "2026-03-12",
           "evidence": "3rd Addendum to Advertisement for Recruitment to the Posts of Odisha Civil Services, 2025 (Advt. No. 05 of 2025-26) – Last Date for Registration, Payment of Examination Fees & Submission of Application is 12.03.2026 till 05.00PM March 5, 2026 download",
-          "line": 458
+          "line": 112
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-29",
+      "extraction_checked_at": "2026-12-30",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
