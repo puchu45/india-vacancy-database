@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-30T15:10:49.648375+05:30",
+  "checked_at": "2026-12-30T15:41:21.139713+05:30",
   "outcomes": [
     {
       "target": "iti",
-      "id": "notice-37608974beeacbec43",
+      "id": "notice-f9defd4c10747e5420",
       "outcome": "needs_post_specific_notice_url"
     },
     {
@@ -13,7 +13,7 @@
     },
     {
       "target": "iti",
-      "id": "notice-f9defd4c10747e5420",
+      "id": "notice-37608974beeacbec43",
       "outcome": "needs_post_specific_notice_url"
     },
     {
@@ -53,13 +53,13 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN-N_1959645",
+      "id": "private-APG_SN-N_1959643",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN-N_1959643",
+      "id": "private-APG_SN_1960724",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -70,19 +70,19 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN_1960724",
+      "id": "private-APG_SN-N_1959637",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN-N_1959645",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "target": "nursing",
       "id": "private-APG_SN_1961435",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "target": "nursing",
-      "id": "private-APG_SN-N_1959637",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
