@@ -1,14 +1,9 @@
 {
-  "checked_at": "2026-12-30T15:41:21.139713+05:30",
+  "checked_at": "2026-12-31T15:10:20.743570+05:30",
   "outcomes": [
     {
       "target": "iti",
-      "id": "notice-f9defd4c10747e5420",
-      "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "iti",
-      "id": "nabard-grade-a-rdbs-2026-12",
+      "id": "uiic-assistant-2026-12",
       "outcome": "no_official_notice_url"
     },
     {
@@ -18,7 +13,12 @@
     },
     {
       "target": "iti",
-      "id": "uiic-assistant-2026-12",
+      "id": "notice-f9defd4c10747e5420",
+      "outcome": "needs_post_specific_notice_url"
+    },
+    {
+      "target": "iti",
+      "id": "nabard-grade-a-rdbs-2026-12",
       "outcome": "no_official_notice_url"
     },
     {
@@ -48,41 +48,23 @@
     },
     {
       "target": "nursing",
-      "id": "wbhealth-e80fe019c9f521de",
-      "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "nursing",
-      "id": "private-APG_SN-N_1959643",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "target": "nursing",
-      "id": "private-APG_SN_1960724",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "target": "nursing",
       "id": "private-hmnh-staff-nurse",
       "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN-N_1959637",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "target": "nursing",
-      "id": "private-APG_SN-N_1959645",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
+      "id": "wbhealth-e80fe019c9f521de",
+      "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "nursing",
       "id": "private-APG_SN_1961435",
+      "outcome": "fetch_failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "target": "nursing",
+      "id": "private-APG_SN-N_1959637",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -102,6 +84,12 @@
         "education",
         "salary"
       ]
+    },
+    {
+      "target": "nursing",
+      "id": "notice-c9777505e318992fdb",
+      "outcome": "no_fields_found",
+      "fields": []
     }
   ],
   "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."

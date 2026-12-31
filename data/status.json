@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-30T15:39:33.151674+05:30",
-  "last_success_at": "2026-12-30T15:39:33.151674+05:30",
+  "last_attempt_at": "2026-12-31T15:09:03.331314+05:30",
+  "last_success_at": "2026-12-31T15:09:03.331314+05:30",
   "source_count": 59,
-  "source_success_count": 28,
-  "source_failed_count": 31,
+  "source_success_count": 26,
+  "source_failed_count": 33,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 15,
-    "nursing": 17
+    "iti": 14,
+    "nursing": 14
   },
   "source_results": [
     {
@@ -24,7 +24,7 @@
     {
       "source": "Andhra Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Arunachal Pradesh Public Service Commission",
@@ -58,8 +58,8 @@
     },
     {
       "source": "C-DAC Current Openings",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "CSIR Recruitment Opportunities",
@@ -134,7 +134,7 @@
     {
       "source": "JIPMER",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "Jalpaiguri",
@@ -158,8 +158,8 @@
     },
     {
       "source": "Kerala PSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Madhya Pradesh Public Service Commission",
@@ -299,7 +299,7 @@
     {
       "source": "West Bengal Health live application portal",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "West Bengal Public Service Commission",

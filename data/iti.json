@@ -1,37 +1,9 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2026-12-30T15:39:33.151674+05:30",
+  "updated_at": "2026-12-31T15:09:03.331314+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
-    {
-      "category": "Central",
-      "ur": null,
-      "fee": null,
-      "verification": "verified",
-      "is_open_confirmed": true,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "last_verified_at": "2026-12-19",
-      "id": "cuh-mmttc-563-2026-computer-assistant",
-      "name": "CUH MMTTC Recruitment — CUH/MMTTC/563",
-      "post": "Computer Assistant",
-      "org": "Central University of Haryana",
-      "state": "Haryana",
-      "seats": 1,
-      "pay": "₹30,000/month; initially three months, contractual",
-      "age": null,
-      "eligibility": "Graduation in any branch with 50% marks, MS Office knowledge and typing 30 WPM; offline typing, skill test and interview.",
-      "medical": "Height, colour vision, domicile and category requirements not stated in retrieved notice.",
-      "notification_date": "2026-12-16",
-      "registration_deadline": "2026-12-30",
-      "deadline": "2026-12-30",
-      "closing_time": "23:59 IST",
-      "apply_url": "https://forms.gle/88AGytMFwuygUayQ9",
-      "notice_url": "https://file.cuh.ac.in/recruitment/advt_no_6b2282ad4766c.pdf",
-      "source_url": "https://file.cuh.ac.in/recruitment/advt_no_6b2282ad4766c.pdf",
-      "application_note": "Official dated notice invites applications through 30 December; exact start date, fees, age and UR allocation not stated. No permanent employment claim."
-    },
     {
       "name": "ASRB ICAR Centralized Combined Examination 2026",
       "org": "Agricultural Scientists Recruitment Board (ASRB) / ICAR",
@@ -358,22 +330,22 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
           "value": "Assistant Professor (Stage-I) (Computer Science) (Advt. No. 27 of 2023-24) – Recommendation Notice November 12, 2026",
           "evidence": "Assistant Professor (Stage-I) (Computer Science) (Advt. No. 27 of 2023-24) – Recommendation Notice November 12, 2026",
-          "line": 47
+          "line": 57
         },
         "seats": {
           "value": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
           "evidence": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
-          "line": 1001
+          "line": 1011
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-30",
+      "extraction_checked_at": "2026-12-31",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
@@ -402,32 +374,32 @@
       "deadline": null,
       "registration_deadline": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "source_url": "https://www.opsc.gov.in/",
       "extracted_fields": {
         "education": {
           "value": "The Online Application form shall be modified according to the corrigendum by 28.02.2024. The concerned candidates may apply afterwards. February 26, 2024",
           "evidence": "The Online Application form shall be modified according to the corrigendum by 28.02.2024. The concerned candidates may apply afterwards. February 26, 2024",
-          "line": 318
+          "line": 320
         },
         "seats": {
           "value": "Language Officer (Advt. No. 03 of 2026-27) – Corrigendum notice to Advertisement for Recruitment to the Posts November 21, 2026",
           "evidence": "Language Officer (Advt. No. 03 of 2026-27) – Corrigendum notice to Advertisement for Recruitment to the Posts November 21, 2026",
-          "line": 30
+          "line": 32
         },
         "age": {
           "value": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
           "evidence": "Corrigendum to Advertisement for Recruitment to the Posts of Asst. Section Officer (Advt. No. 26 of 2021-22) in connection with fixation of upper age limit January 20, 2022",
-          "line": 663
+          "line": 665
         },
         "deadline_candidate": {
           "value": "2026-03-12",
           "evidence": "3rd Addendum to Advertisement for Recruitment to the Posts of Odisha Civil Services, 2025 (Advt. No. 05 of 2025-26) – Last Date for Registration, Payment of Examination Fees & Submission of Application is 12.03.2026 till 05.00PM March 5, 2026 download",
-          "line": 112
+          "line": 114
         }
       },
       "extraction_status": "fields_found",
-      "extraction_checked_at": "2026-12-30",
+      "extraction_checked_at": "2026-12-31",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
       "eligibility_review_required": true,
