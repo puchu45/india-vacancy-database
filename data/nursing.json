@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "nursing",
-  "updated_at": "2026-12-31T15:09:03.331314+05:30",
+  "updated_at": "2026-12-31T15:30:31.063449+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -390,7 +390,8 @@
       "extraction_checked_at": "2026-12-31",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "registration_open_confirmed": false
     },
     {
       "id": "private-spectra-eye-nurse",
