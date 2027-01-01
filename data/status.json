@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-31T15:30:31.063449+05:30",
-  "last_success_at": "2026-12-31T15:30:31.063449+05:30",
+  "last_attempt_at": "2027-01-01T15:28:05.123607+05:30",
+  "last_success_at": "2027-01-01T15:28:05.123607+05:30",
   "source_count": 59,
   "source_success_count": 26,
   "source_failed_count": 33,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 14,
-    "nursing": 14
+    "iti": 13,
+    "nursing": 17
   },
   "source_results": [
     {
@@ -113,8 +113,8 @@
     },
     {
       "source": "IBPS",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -134,7 +134,7 @@
     {
       "source": "JIPMER",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "Jalpaiguri",
@@ -178,8 +178,8 @@
     },
     {
       "source": "Meghalaya Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Mizoram Public Service Commission",

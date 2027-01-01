@@ -1,20 +1,15 @@
 {
-  "checked_at": "2026-12-31T15:31:42.275605+05:30",
+  "checked_at": "2027-01-01T15:29:42.664614+05:30",
   "outcomes": [
     {
       "target": "iti",
-      "id": "notice-37608974beeacbec43",
+      "id": "notice-f9defd4c10747e5420",
       "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "iti",
       "id": "nabard-grade-a-rdbs-2026-12",
       "outcome": "no_official_notice_url"
-    },
-    {
-      "target": "iti",
-      "id": "notice-f9defd4c10747e5420",
-      "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "iti",
@@ -43,12 +38,12 @@
     },
     {
       "target": "nursing",
-      "id": "cooch-nuhm-2026-11-26",
+      "id": "wbhealth-e80fe019c9f521de",
       "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "nursing",
-      "id": "wbhealth-e80fe019c9f521de",
+      "id": "cooch-nuhm-2026-11-26",
       "outcome": "needs_post_specific_notice_url"
     },
     {
@@ -78,6 +73,12 @@
     },
     {
       "target": "nursing",
+      "id": "notice-c9777505e318992fdb",
+      "outcome": "no_fields_found",
+      "fields": []
+    },
+    {
+      "target": "nursing",
       "id": "private-spectra-eye-nurse",
       "outcome": "fields_found",
       "fields": [
@@ -87,9 +88,17 @@
     },
     {
       "target": "nursing",
-      "id": "notice-c9777505e318992fdb",
-      "outcome": "no_fields_found",
-      "fields": []
+      "id": "private-surya-staff-nurse-mumbai-pune-2027",
+      "outcome": "fields_found",
+      "fields": [
+        "education"
+      ]
+    },
+    {
+      "target": "nursing",
+      "id": "nlc-09-2026-nurse-17",
+      "outcome": "fetch_failed",
+      "error": "<urlopen error timed out>"
     }
   ],
   "policy": "Extracted fields are evidence candidates. Personal eligibility and open registration remain unverified until independently reviewed against the post-specific official notice."
