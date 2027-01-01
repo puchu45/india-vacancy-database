@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T15:29:42.664614+05:30",
+  "checked_at": "2027-01-01T16:03:11.883137+05:30",
   "outcomes": [
     {
       "target": "iti",
@@ -38,12 +38,12 @@
     },
     {
       "target": "nursing",
-      "id": "wbhealth-e80fe019c9f521de",
+      "id": "cooch-nuhm-2026-11-26",
       "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "nursing",
-      "id": "cooch-nuhm-2026-11-26",
+      "id": "wbhealth-e80fe019c9f521de",
       "outcome": "needs_post_specific_notice_url"
     },
     {
@@ -53,13 +53,13 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN-N_1959637",
+      "id": "private-APG_SN_1961435",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN_1961435",
+      "id": "private-APG_SN-N_1959637",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
