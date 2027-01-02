@@ -1,19 +1,14 @@
 {
-  "checked_at": "2027-01-01T16:03:11.883137+05:30",
+  "checked_at": "2027-01-02T14:56:55.165318+05:30",
   "outcomes": [
     {
       "target": "iti",
-      "id": "notice-f9defd4c10747e5420",
-      "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "iti",
-      "id": "nabard-grade-a-rdbs-2026-12",
+      "id": "uiic-assistant-2026-12",
       "outcome": "no_official_notice_url"
     },
     {
       "target": "iti",
-      "id": "uiic-assistant-2026-12",
+      "id": "nabard-grade-a-rdbs-2026-12",
       "outcome": "no_official_notice_url"
     },
     {
@@ -38,11 +33,6 @@
     },
     {
       "target": "nursing",
-      "id": "cooch-nuhm-2026-11-26",
-      "outcome": "needs_post_specific_notice_url"
-    },
-    {
-      "target": "nursing",
       "id": "wbhealth-e80fe019c9f521de",
       "outcome": "needs_post_specific_notice_url"
     },
@@ -53,13 +43,12 @@
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN_1961435",
-      "outcome": "fetch_failed",
-      "error": "HTTP Error 403: Forbidden"
+      "id": "cooch-nuhm-2026-11-26",
+      "outcome": "needs_post_specific_notice_url"
     },
     {
       "target": "nursing",
-      "id": "private-APG_SN-N_1959637",
+      "id": "private-APG_SN_1961435",
       "outcome": "fetch_failed",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -73,9 +62,19 @@
     },
     {
       "target": "nursing",
-      "id": "notice-c9777505e318992fdb",
-      "outcome": "no_fields_found",
-      "fields": []
+      "id": "private-delta-hospitals-gnm-staff-nurse-2027-01-02",
+      "outcome": "fields_found",
+      "fields": [
+        "education"
+      ]
+    },
+    {
+      "target": "nursing",
+      "id": "private-sangi-hospital-nursing-staff-2027-01-02",
+      "outcome": "fields_found",
+      "fields": [
+        "education"
+      ]
     },
     {
       "target": "nursing",
@@ -88,7 +87,21 @@
     },
     {
       "target": "nursing",
+      "id": "notice-c9777505e318992fdb",
+      "outcome": "no_fields_found",
+      "fields": []
+    },
+    {
+      "target": "nursing",
       "id": "private-surya-staff-nurse-mumbai-pune-2027",
+      "outcome": "fields_found",
+      "fields": [
+        "education"
+      ]
+    },
+    {
+      "target": "nursing",
+      "id": "private-kanishk-staff-nurse-dehradun-2027-01-02",
       "outcome": "fields_found",
       "fields": [
         "education"

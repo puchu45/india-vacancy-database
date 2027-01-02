@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2027-01-01T16:01:34.917422+05:30",
-  "last_success_at": "2027-01-01T16:01:34.917422+05:30",
+  "last_attempt_at": "2027-01-02T14:55:17.768059+05:30",
+  "last_success_at": "2027-01-02T14:55:17.768059+05:30",
   "source_count": 59,
-  "source_success_count": 25,
-  "source_failed_count": 34,
+  "source_success_count": 26,
+  "source_failed_count": 33,
   "coverage_complete": false,
   "record_counts": {
-    "iti": 13,
-    "nursing": 17
+    "iti": 12,
+    "nursing": 19
   },
   "source_results": [
     {
@@ -109,12 +109,12 @@
     {
       "source": "Himachal Pradesh Public Service Commission",
       "ok": false,
-      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "IBPS",
-      "ok": false,
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "ICAR CIRCOT Official Notifications",
@@ -193,13 +193,13 @@
     },
     {
       "source": "Nagaland Public Service Commission",
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "candidates": 0
     },
     {
       "source": "Odisha OSSSC",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "source": "Odisha Public Service Commission",
