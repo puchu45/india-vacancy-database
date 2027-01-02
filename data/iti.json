@@ -285,50 +285,6 @@
       "seats": 1,
       "ur": 1,
       "eligibility": "Engineering diploma or bachelor’s degree, or ITI with two years’ experience; direct recruitment; written and skill tests. Technical duties not necessarily desk-based."
-    },
-    {
-      "id": "notice-618836812cc4061638",
-      "target": "iti",
-      "name": "assignment Results NEW View examination results chevron_right",
-      "post": "Post Graduate Teacher (Advt. No. 25 of 2023-24) (Economics) – Revised Cut Off Marks",
-      "org": "Odisha Public Service Commission",
-      "state": "Odisha",
-      "category": "State",
-      "tag": "NOTICE FOUND — VERIFY OPENING",
-      "verification": "needs_review",
-      "is_open_confirmed": false,
-      "seats": null,
-      "ur": null,
-      "fee": null,
-      "pay": null,
-      "age": null,
-      "eligibility": "Official recruitment link discovered; eligibility, seats, fee, opening status and deadline NOT verified.",
-      "medical": "Not verified",
-      "apply_url": null,
-      "notice_url": "https://www.opsc.gov.in/results",
-      "deadline": null,
-      "registration_deadline": null,
-      "first_seen": "2026-12-23",
-      "last_seen": "2027-01-01",
-      "source_url": "https://www.opsc.gov.in/",
-      "extracted_fields": {
-        "education": {
-          "value": "Assistant Professor (Stage-I) (Computer Science) (Advt. No. 27 of 2023-24) – Recommendation Notice November 12, 2026",
-          "evidence": "Assistant Professor (Stage-I) (Computer Science) (Advt. No. 27 of 2023-24) – Recommendation Notice November 12, 2026",
-          "line": 57
-        },
-        "seats": {
-          "value": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
-          "evidence": "Recommendation Notice – Recruitment to the posts of Assistant Professor (Broad Specialty) (General Surgery) (Advt. No. 29 of 2023-24) May 14, 2025",
-          "line": 1011
-        }
-      },
-      "extraction_status": "fields_found",
-      "extraction_checked_at": "2027-01-01",
-      "extraction_document_type": "html",
-      "extraction_pages_read": 1,
-      "eligibility_review_required": true,
-      "registration_open_confirmed": false
     }
   ]
 }
