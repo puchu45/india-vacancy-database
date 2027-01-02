@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "iti",
-  "updated_at": "2027-01-02T14:55:17.768059+05:30",
+  "updated_at": "2027-01-02T15:17:51.557127+05:30",
   "disclaimer": "These are UNVERIFIED notice links, not confirmed open positions or verified eligibility. Check official notice.",
   "vacancies": [
     {
@@ -327,7 +327,8 @@
       "extraction_checked_at": "2027-01-02",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "registration_open_confirmed": false
     },
     {
       "id": "notice-06f6f77a66cc1f6633",
@@ -380,7 +381,8 @@
       "extraction_checked_at": "2027-01-02",
       "extraction_document_type": "html",
       "extraction_pages_read": 1,
-      "eligibility_review_required": true
+      "eligibility_review_required": true,
+      "registration_open_confirmed": false
     }
   ]
 }
